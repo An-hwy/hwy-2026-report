@@ -1,0 +1,559 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>黄文渊 · 2026 年度工作总结 · 技术一群版</title><style>*{box-sizing:border-box} :root{--paper:#f8f6ef;--ink:#123535;--ocean:#11484a;--lime:#daf483;--gold:#ffb571;--mute:#526966;--line:#cfd8cd;--teal:#087666;--pad:clamp(20px,5.4vw,86px);--r:20px;color-scheme:light;font:16px/1.76 "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;scroll-behavior:smooth;scroll-padding-top:78px}
+body,h1,h2,h3,p,figure,blockquote,ul,ol{margin:0}body{color:var(--ink);background:var(--paper);text-rendering:optimizeLegibility;overflow-wrap:anywhere}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;padding:0;color:inherit}button,a{touch-action:manipulation}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c97626;outline-offset:4px}button:disabled{opacity:.4;cursor:default}::selection{color:#112e30;background:var(--lime)}.wrap{max-width:1280px;padding-inline:var(--pad);margin:auto}.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{position:sticky;top:0;z-index:9;background:#f8f6eff5;border-bottom:1px solid #163d3b25;backdrop-filter:blur(14px)}nav .wrap{height:68px}.brand,.menu,.tools,.switch,.heroLink,.note,.id{display:flex;align-items:center;gap:12px}.brand{font-weight:700;white-space:nowrap;letter-spacing:.03em}.brand svg{width:35px;height:35px}.brand small{font-size:12px;font-weight:500;letter-spacing:.03em;border-left:1px solid var(--line);padding-left:12px}.menu{gap:clamp(15px,2.9vw,38px);font-size:14px}.menu a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:7px}.primary,.print,.pill,.switch button,.close{border-radius:40px;line-height:1.4;font-size:14px;padding:11px 19px;font-weight:600;transition:background .15s,color .15s}.primary{color:white;background:var(--ink);white-space:nowrap}.primary:hover{background:var(--teal)}.primary span{padding-left:6px}.print,.close{border:1px solid var(--line)}.print:hover,.close:hover{background:#e0edeb}#progress{position:absolute;bottom:-1px;height:2px;background:var(--teal);width:0}
+.hero{background:#0a3336;color:var(--paper);overflow:hidden;position:relative}.hero .wrap{min-height:clamp(470px,42vw,580px);display:flex;align-items:center;position:relative}.heroCopy{z-index:2;width:57%;padding:57px 0 65px}.eyebrow,.num,.kicker,.count,.date,.tiny,figcaption,.legend,small,.chartnote{font-size:13px}.eyebrow,.kicker,.count,.num,.tiny,.date{font-family:"Cascadia Mono","Consolas","Microsoft YaHei",monospace;font-weight:600;letter-spacing:.055em}.eyebrow,.kicker{display:flex;align-items:center;gap:10px}.eyebrow{color:var(--lime)}.eyebrow:before,.kicker:before{content:"";display:inline-block;width:24px;height:2px;background:currentColor}.hero h1{font-size:clamp(46px,4.96vw,75px);line-height:1.19;letter-spacing:-.032em;margin:24px 0 22px;font-weight:800;text-wrap:balance}.hero h1 em{color:var(--lime);font-style:normal}.heroCopy>p{color:#d1e4df;max-width:535px;width:90%;font-size:clamp(15px,1.28vw,17px);line-height:1.95}.heroLink{margin-top:28px;color:white;width:fit-content;font-size:14px}.heroLink span{display:grid;place-items:center;border-radius:50%;border:1px solid #85a9a3;color:var(--lime);width:33px;height:33px;font-size:20px}.heroLink:hover span{color:#103a3b;background:var(--lime)}.map{position:absolute;right:-3%;top:0;height:100%;width:60%;pointer-events:none}.map svg{width:100%;height:100%;display:block}.hero .map:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a3336,transparent 21%)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);padding:30px 0}.stat{padding:0 12px 0 clamp(16px,2.65vw,40px);border-left:1px solid var(--line)}.stat:first-child{padding-left:0;border:0}.stat strong,.metric,.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;font-variant-numeric:lining-nums tabular-nums}.stat strong{font-size:clamp(33px,3.48vw,52px);display:block;letter-spacing:-.04em}.stat b,.metric small{font-family:"Microsoft YaHei",sans-serif;font-size:15px;letter-spacing:normal;padding-left:7px;font-weight:500}.stat p{font-size:14px;color:var(--mute);margin-top:6px;line-height:1.6}.quote{display:grid;grid-template-columns:1fr 2.8fr;gap:5%;padding:45px 0 0}.quote p{font-size:clamp(18px,1.65vw,22px);font-weight:500;line-height:1.85}.introName{display:flex;align-items:center;gap:14px;align-self:start}.badge{height:49px;width:49px;border-radius:50%;background:var(--ink);display:grid;place-items:center;color:var(--lime);font-family:Georgia,serif;font-size:19px}.introName b{display:block;font-size:16px}.introName small{color:var(--mute);display:block}
+.block{padding-block:clamp(50px,6.2vw,88px)}.rule{border-top:1px solid var(--line)}.kicker,.num{color:var(--teal)}h2{font-size:clamp(29px,3.1vw,44px);letter-spacing:-.025em;line-height:1.35;margin:12px 0 0}h3{font-size:clamp(19px,1.58vw,23px);line-height:1.5;letter-spacing:-.015em}.desc{max-width:790px;color:var(--mute);margin-top:15px;line-height:1.95}.switch{gap:8px;flex-wrap:wrap}.switch button{border:1px solid #b8c9c1;white-space:nowrap;font-weight:500}.switch button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}.switch button:hover:not([aria-pressed=true]){background:#dce8df}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);margin:32px 0 0;border-top:1px solid var(--line);gap:0}.tabs button{padding:19px 0;text-align:left;border-bottom:3px solid transparent;display:flex;align-items:baseline;gap:13px;line-height:1.4;font-size:15px;color:var(--mute)}.tabs button strong{font:26px Georgia,serif;letter-spacing:-.02em}.tabs button[aria-pressed=true],.tabs button:hover{color:var(--teal);border-bottom-color:var(--teal);font-weight:700}.month,.caseGrid,.support,.gallery,.barGrid,.planList,.expSide,.expBox,.lessons,.privateGrid,.yearGrid{display:grid;gap:24px}.month{grid-template-columns:.93fr 1.25fr;gap:6%;padding:36px 40px 39px;background:#e3eae2;border-radius:0 0 var(--r) var(--r)}.month p,.case p,.summary p,.privateCard p,.monthBody p,.lesson p,.expSide p,.plan p,.weekly p,.yearEntry p,.module p{color:#3c5553;margin-top:10px;line-height:1.85}.month h3{font-size:clamp(23px,2vw,30px);margin-top:10px;line-height:1.4}.monthRight p:first-child{margin:0}.month .result,.plan .result{font-size:15px;border-top:1px solid #bfcfc6;margin-top:17px;padding-top:15px;color:#0e6660}.monthLeft small{color:var(--teal)}.support,.lessons{grid-template-columns:repeat(3,1fr);gap:clamp(18px,3.2vw,52px);margin-top:37px}.summary p{font-size:15px}.summary h3{font-size:18px}.lessons{margin-top:32px}.lesson{position:relative;border-top:1px solid #9bb0a7;padding-top:19px}.lesson h3{margin:12px 0}.lesson small,.privateCard small{display:block;padding:16px 0 0;color:var(--mute);font-size:14px}.lesson .id{gap:8px;color:var(--teal);font-size:13px}.lesson .id:before,.dot{content:'';width:8px;height:8px;display:inline-block;border-radius:50%;background:currentColor}.lesson p{font-size:16px}.lesson small{margin-top:2px}
+.dark{background:var(--ink);color:#f7f7eb}.dark .kicker{color:var(--lime)}.dark .desc{color:#cfdfd9}.gallery{grid-template-columns:1fr .8fr;align-items:center;gap:5%;margin-top:37px}.gallery figure{min-width:0}.stage{display:block;width:100%;aspect-ratio:16/9;border:1px solid #688781;border-radius:14px;overflow:hidden;position:relative;background:#081f21}.stage img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.stage:after{content:'↗';position:absolute;top:11px;right:11px;border-radius:50%;width:32px;height:32px;color:white;background:#112e33bb;font-size:18px;line-height:32px;text-align:center}.stage:hover:after{background:#0b302f}.gallery figcaption{margin:13px 0 20px;color:#c7dcd8;min-height:4.7em;font-size:14px}.gallery figcaption b{font-size:16px;margin-right:9px;color:var(--lime)}.gallery .switch{gap:7px}.dark .switch button{padding:8px 13px;font-size:13px;border:1px solid #6e8a82}.dark .switch button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}.dark .switch button:hover:not([aria-pressed=true]){background:#2d5957}.module{border-top:1px solid #41625f;padding:0;display:block}.module:last-child{border-bottom:1px solid #41625f}.module summary,.weekly summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;font-weight:600;font-size:17px;padding:13px 0}.module summary::-webkit-details-marker,.weekly summary::-webkit-details-marker{display:none}.module summary:after,.weekly summary:after{content:'+';font:22px Arial;margin-left:auto}.module[open] summary:after,.weekly[open] summary:after{content:'−'}.module[open] summary{color:var(--lime)}.module .num{color:#b2ccbd;font-size:13px}.module p{color:#dceee6;font-size:15px;margin:0 10px 18px 35px}.hint{font-size:12px;color:#abc9bf;margin-top:18px}
+.barGrid{grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}.measure,.expBox,.privateCard{border:1px solid var(--line);background:#fffef9;border-radius:var(--r);padding:clamp(20px,2.1vw,32px)}.measure h3{font-size:17px}.measure p,.chartnote{color:var(--mute);font-size:14px;line-height:1.75;margin-top:16px}.legend{display:flex;gap:16px;align-items:center;color:var(--mute)}.legend i{margin-right:6px}.before{background:#a3b8ad}.after{background:var(--teal)}.barline{display:grid;grid-template-columns:46px 1fr 92px;align-items:center;gap:10px;margin-top:11px;font-size:14px;color:var(--mute)}.barline b{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums;font-size:15px}.track{background:#ecf0ea;border-radius:5px;height:12px;overflow:hidden}.track i{display:block;height:100%;border-radius:5px;transition:width .25s}.measure h3+.barline{margin-top:20px}.chartnote{font-size:13px;max-width:970px}.expBox{margin-top:28px;grid-template-columns:.85fr 1fr;align-items:center;gap:6%;padding:30px 38px}.expBox p{font-size:15px;line-height:1.85}.expBox .switch{margin:16px 0}.expBox .num{margin-bottom:6px}.expBox h3{margin:0}.expBox .switch button{font-size:13px;padding:9px 15px}.experiment h3{font-size:21px}.battle{display:grid;gap:17px}.battle .row{font-size:15px;align-items:baseline;gap:10px}.battle .metric{font-size:36px;white-space:nowrap;flex-shrink:0}.battle .track{height:17px;margin-top:7px}.battle .track i{background:#c58141}.battle>div:nth-child(2) i{background:var(--teal)}.battle strong{font-weight:700}.battle small{color:var(--mute)}.expSide{grid-template-columns:1fr 1fr;gap:6%;margin-top:32px}.expSide p{font-size:15px}.expSide h3{font-size:19px}.tint{background:#e6efe5}.planList{gap:0;margin-top:28px}.plan{display:grid;grid-template-columns:1fr 2.4fr 1.6fr;gap:5%;border-top:1px solid #afc3b8;padding:28px 0}.plan:last-child{padding-bottom:0}.plan .result{border:0;padding:0;margin:0}.plan .date{color:var(--teal);font-size:15px}.plan .result b{display:block;font-size:13px;margin-bottom:8px}.weekly{border-bottom:1px solid var(--line)}.weekly summary{font-size:16px;line-height:1.5;gap:15px;padding-block:16px}.weekly .num{min-width:100px}.weekly p{padding:0 34px 20px 115px;margin:0;font-size:15px}.records{margin-top:26px;border-top:1px solid var(--line)}footer{background:#0c3134;color:#cfe0d9;padding:29px 0;font-size:13px}footer a{color:var(--lime)}.tiny{font-size:12px;color:var(--mute);letter-spacing:.02em}
+.yearGrid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:22px;gap:28px}.yearEntry{border-top:2px solid var(--teal);padding:18px 0}.yearEntry h3{font-size:19px;margin:12px 0 0}.yearEntry p{font-size:15px}.yearEntry .num{letter-spacing:0}.yearNav{margin-top:26px}.privateGrid{grid-template-columns:1fr 1fr;margin-top:24px;gap:18px}.privateCard p{font-size:15px}.privateCard:nth-child(3){grid-column:1/-1;background:#e6eee2}.privateCard h3{margin-top:8px}.wide{width:100%}dialog{border:0;max-width:min(740px,94vw);max-height:88dvh;color:var(--ink);background:var(--paper);padding:0;border-radius:20px;box-shadow:0 12px 90px #031b2780}dialog::backdrop{background:#061e21c9;backdrop-filter:blur(6px)}body:has(dialog[open]){overflow:hidden}.dialogHead{position:sticky;top:0;background:var(--paper);padding:20px 28px 15px;border-bottom:1px solid var(--line)}.dialogHead h2{font-size:21px;margin:0}.dialogText{padding:20px 28px 26px;line-height:1.95}.dialogText p+p{margin-top:14px}#viewer{max-width:min(1400px,96vw);background:var(--ink);color:white}#viewer img{display:block;max-height:76vh;max-width:100%;margin:auto}#viewer .row{padding:12px 20px;font-size:14px}#viewer .close:hover{color:var(--ink)}.close{padding:8px 13px}.printOnly,[hidden]{display:none!important}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
+.pillar{border:1px solid var(--line);border-top:4px solid var(--teal);background:#fffef9;border-radius:var(--r);padding:24px 28px;display:flex;flex-direction:column;gap:10px}
+.pillar:nth-child(3),.pillar:nth-child(4){border-top-color:#c58141}
+.pillar .id{font-size:12.5px;color:var(--teal);font-weight:700;letter-spacing:.04em}
+.pillar:nth-child(3) .id,.pillar:nth-child(4) .id{color:#9f6229}
+.pillar h3{font-size:clamp(19px,1.5vw,22px);margin:0}
+.pillar p{font-size:15px;color:#3c5553;line-height:1.8;margin:0}
+.pillar .pout{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink);font-weight:600}
+.lessons4{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.lstep{margin-top:11px;font-size:14.5px;line-height:1.78;color:#3c5553}
+.lstep b{display:inline-block;min-width:auto;text-align:center;color:var(--ink);font-size:12.5px;letter-spacing:.03em;margin-right:8px;padding:1px 9px;border-radius:6px;background:#e4ede6;vertical-align:baseline}
+.lstep code{font-family:"Cascadia Mono","Consolas",monospace;font-size:.9em;background:#e9efea;padding:1px 5px;border-radius:4px}
+.lstep.fix b{background:#dcf4ee;color:#085d51}
+.lstep.keep b{background:#f7ebd6;color:#7a4a18}
+.pitch{border:1px solid #9ec2ba;background:linear-gradient(135deg,#eef6f2,#fbfaf4);border-radius:var(--r);padding:28px 32px;margin-top:26px}
+.pitchHead{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #c5dbd4}
+.pitchHead h3{font-size:clamp(20px,1.7vw,25px);color:var(--ink)}
+.pitchHead span{font-size:13px;color:var(--teal);font-weight:700}
+.pitchGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:18px}
+.pitchItem h4{margin:0 0 6px;font-size:14px;color:var(--teal);letter-spacing:.02em}
+.pitchItem p{margin:0;font-size:14.5px;color:#284644;line-height:1.82}
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px;padding-top:18px;border-top:1px dashed #b4cbc4}
+.fnode{background:#ffffff;border:1px solid #c7dad4;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;color:var(--ink);text-align:center;position:relative;line-height:1.45}
+.fnode small{display:block;font-size:11.5px;color:var(--teal);font-weight:700;margin-bottom:3px;font-family:"Cascadia Mono","Consolas",monospace}
+.barGrid .measure.wide{grid-column:1/-1}
+.projHero{margin-top:28px;background:linear-gradient(135deg,#0c383b,#144f52);color:#f7f7eb;border-radius:var(--r);padding:28px 32px;display:flex;flex-direction:column;gap:20px}
+.pHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.projHero .pHead h3{font-size:clamp(22px,2vw,28px);color:#fbffec;margin:0}
+.pBadge{font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px;white-space:nowrap;letter-spacing:.02em;background:#e3ece7;color:#0e534a}
+.projHero .pBadge{background:var(--lime);color:#103535}
+.pNums{display:flex;flex-wrap:wrap;gap:18px 40px;padding-bottom:18px;border-bottom:1px solid #2b6365}
+.pNums strong{display:block;font:clamp(25px,2.5vw,34px)/1.12 Georgia,"Times New Roman",serif;font-variant-numeric:lining-nums tabular-nums;color:var(--lime)}
+.pNums span{display:block;font-size:12.5px;color:#c7dfda;margin-top:5px}
+.pCols{display:grid;grid-template-columns:1fr 1fr;gap:18px 36px}
+.pCols h4{margin:0 0 8px;font-size:13px;letter-spacing:.04em;color:#a8cdc4;font-weight:700}
+.pCols ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14.5px;line-height:1.7;color:#ecf5f1}
+.pCols p{margin:0;font-size:14.5px;line-height:1.78;color:#3c5553}
+.projGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.projCard{border:1px solid var(--line);border-top:3px solid var(--teal);background:#fffef9;border-radius:var(--r);padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+.projCard.span2{grid-column:1/-1;border-top-color:#c58141}
+.projCard .pHead h3{font-size:clamp(18px,1.45vw,21px);margin:0;color:var(--ink)}
+.projCard .pNums{border-bottom-color:#dbe3dd;padding-bottom:13px;gap:14px 30px}
+.projCard .pNums strong{font-size:clamp(22px,2vw,28px);color:var(--ink)}
+.projCard .pNums span{color:var(--mute);font-size:12px}
+.projCard .pCols h4{color:var(--teal);font-size:12.5px;margin-bottom:5px}
+.projCard:not(.span2) .pCols{grid-template-columns:1fr;gap:12px}
+@media(max-width:760px){.pillars,.lessons4,.pitchGrid,.projGrid,.pCols{grid-template-columns:1fr}.projCard.span2{grid-column:auto}.projHero,.projCard{padding:20px 18px}.pNums{gap:14px 24px}.funnel{grid-template-columns:1fr 1fr}.pitch{padding:20px 18px}.pillar{padding:20px}.barGrid .measure.wide{grid-column:auto}}
+@media print{.projHero,.projCard{break-inside:avoid;border:1px solid #bfcfc3;background:white!important;color:#143a39!important}.projHero .pNums strong,.projHero .pHead h3,.projHero .pCols ul,.projHero .pCols h4,.projHero .pNums span{color:#143a39!important}.projGrid{grid-template-columns:1fr 1fr;gap:12px}}
+@media(max-width:390px){.funnel{grid-template-columns:1fr}}
+@media print{.pillars,.lessons4,.pitchGrid{grid-template-columns:1fr 1fr;gap:12px}.pillar,.pitch{break-inside:avoid;padding:10px;border:1px solid #bfcfc3;background:white!important}.funnel{grid-template-columns:repeat(4,1fr)}}
+.pairStack{display:grid;gap:24px;margin-top:34px}
+.cmpCard{background:#0f3134;border:1px solid #355a58;border-radius:20px;padding:22px 24px 20px;box-shadow:0 16px 40px #0000002e}
+.cmpHead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.cmpHead h3{margin:0;font-size:clamp(19px,1.65vw,23px);color:#fbffec}
+.cmpHead span{font-size:12.5px;color:#b9d4cd}
+.cmpGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.shotTile{position:relative;display:flex;flex-direction:column;background:#0a2224;border:1px solid #3a605e;border-radius:14px;overflow:hidden;text-align:left;cursor:pointer;transition:transform .16s ease,border-color .16s ease}
+.shotTile:hover{transform:translateY(-2px);border-color:var(--lime)}
+.shotBadge{position:absolute;top:10px;left:10px;z-index:2;padding:4px 11px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(6px)}
+.shotBadge.bad{background:#6e2620e8;color:#ffe6e3;border:1px solid #c9685d}
+.shotBadge.good{background:#0c5f50eb;color:#dcffea;border:1px solid #59c9a5}
+.shotBadge.info{background:#12384aeb;color:#e4f4ff;border:1px solid #6ba6c4}
+.shotFrame{width:100%;aspect-ratio:16/9;background:#07191b;display:block;overflow:hidden}
+.shotFrame img{width:100%;height:100%;object-fit:contain;display:block}
+.cmpDesc{margin:14px 0 0;font-size:14.5px;line-height:1.78;color:#d6e7e1}
+.shotGridTop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.shotGridBot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.pageCard{display:flex;flex-direction:column;background:#0f3134;border:1px solid #355a58;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;transition:transform .16s ease,border-color .16s ease;box-shadow:0 12px 30px #00000024}
+.pageCard:hover{transform:translateY(-2px);border-color:var(--lime)}
+.pageCard .shotFrame{background:#07191b;border-bottom:1px solid #2b4d4b}
+.pageMeta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:5px}
+.pageMeta b{font-size:16px;color:#fbffec;display:flex;align-items:center;gap:8px}
+.pageMeta b span{font:600 12px "Cascadia Mono","Consolas",monospace;color:var(--lime);opacity:.9}
+.pageMeta p{margin:0;font-size:13.5px;line-height:1.68;color:#cbe0d9}
+.shotZoomHint{font-size:12.5px;color:#a8c7be;margin-top:16px;text-align:right}
+@media(max-width:960px){.shotGridBot{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.cmpGrid,.shotGridTop,.shotGridBot{grid-template-columns:1fr}.cmpCard{padding:16px 14px 15px}.shotBadge{font-size:11px;padding:3px 9px}.pageMeta{padding:12px 14px 14px}}
+@media print{.cmpCard,.pageCard{break-inside:avoid;border:1px solid #bfcfc3;background:white!important;box-shadow:none!important}.cmpHead h3,.cmpDesc,.pageMeta b,.pageMeta p{color:#143a39!important}.shotGridTop,.shotGridBot,.cmpGrid{grid-template-columns:1fr 1fr;gap:10px}}
+.l1Two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}
+.l1Card{border:1px solid #9ec2ba;border-top:4px solid var(--teal);background:#fffef9;border-radius:var(--r);padding:22px 26px;display:flex;flex-direction:column;gap:11px}
+.l1Card:nth-child(2){border-top-color:#c58141}
+.l1Head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.l1Head h3{margin:0;font-size:clamp(18px,1.5vw,21px);color:var(--ink)}
+.l1Badge{font-size:12px;font-weight:700;padding:3px 11px;border-radius:99px;background:#dcf4ee;color:#085d51;white-space:nowrap}
+.l1Card:nth-child(2) .l1Badge{background:#f7ebd6;color:#7a4a18}
+.l1Row{font-size:15px;line-height:1.72;color:#3c5553;margin:0}
+.l1Row b{display:inline-block;margin-right:7px;padding:1px 8px;border-radius:6px;font-size:12.5px;background:#e4ede6;color:var(--ink)}
+.l1Row.do b{background:#dcf4ee;color:#085d51}
+.l1Card:nth-child(2) .l1Row.do b{background:#f7ebd6;color:#7a4a18}
+@media(max-width:760px){.l1Two{grid-template-columns:1fr}.l1Card{padding:18px 18px}}
+@media print{.l1Two{grid-template-columns:1fr 1fr;gap:12px}.l1Card{break-inside:avoid}}
+.cmpMethod{margin-top:22px;border:1px solid var(--line);background:#fffef9;border-radius:var(--r);padding:26px 30px}
+.cmHead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid #e1e8e1}
+.cmHead .num{margin-bottom:5px}
+.cmHead h3{margin:0;font-size:clamp(19px,1.7vw,23px);color:var(--ink)}
+.cmSub{margin:7px 0 0;font-size:14px;color:var(--mute);line-height:1.65}
+.cmSub b{color:var(--ink)}
+.cmHead .switch{margin:0;flex-shrink:0}
+.cmHead .switch button{font-size:13px;padding:8px 14px}
+.cmGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.cmCol{border:1px solid #d7e0d9;border-top:4px solid var(--teal);border-radius:16px;padding:18px 20px 20px;background:#f4faf7;display:flex;flex-direction:column;gap:12px}
+.cmCol.bad{border-top-color:#c58141;background:#fdf9f4;border-color:#e8dbcc}
+.cmTag{align-self:flex-start;font-size:12.5px;font-weight:700;padding:3px 11px;border-radius:99px;background:#dcf4ee;color:#085d51}
+.cmCol.bad .cmTag{background:#f7e8d8;color:#8a4f1b}
+.cmQuote{margin:0;padding:11px 14px;border-radius:10px;background:#ffffff;border-left:3px solid var(--teal);font-size:15px;font-weight:600;color:var(--ink);line-height:1.58}
+.cmCol.bad .cmQuote{border-left-color:#c58141}
+.cmWhy{margin:0;font-size:13.5px;color:#47605d;line-height:1.65}
+.cmStat{margin-top:auto;padding-top:12px;border-top:1px dashed #c8d7cf}
+.cmCol.bad .cmStat{border-top-color:#e2d2be}
+.cmStat .row{align-items:baseline;gap:10px;font-size:13.5px}
+.cmStat strong{color:var(--ink)}
+.cmStat small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
+.cmStat .metric{font-size:32px;white-space:nowrap;flex-shrink:0}
+.cmStat .track{height:14px;margin-top:8px;background:#e4ece7}
+.cmCol.bad .track{background:#efe5d8}
+.cmStat .track i{background:var(--teal)}
+.cmCol.bad .track i{background:#c58141}
+@media(max-width:760px){.cmpMethod{padding:18px 16px}.cmGrid{grid-template-columns:1fr;gap:14px}.cmStat .metric{font-size:28px}}
+@media print{.cmpMethod{break-inside:avoid;padding:12px}.cmGrid{grid-template-columns:1fr 1fr;gap:12px}}
+.tlMock{background:#ffffff;border:1px solid #d5dfd8;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cmCol.bad .tlMock{border-color:#e4d3be}
+.tlQ{font-size:15px;font-weight:700;color:var(--ink);line-height:1.5;margin:0}
+.tlEmpty{flex:1;min-height:112px;display:grid;place-items:center;text-align:center;padding:16px 14px;border:1.5px dashed #d6c5b0;border-radius:10px;background:#faf6f0;color:#8c6d4e;font-size:13.5px;line-height:1.6}
+.tlAxis{display:grid;gap:10px;position:relative;padding-left:18px;margin:2px 0}
+.tlAxis:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:#9fd2c4;border-radius:2px}
+.tlNode{position:relative;font-size:13.5px;line-height:1.55;color:#2c4946}
+.tlNode:before{content:"";position:absolute;left:-18px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid #ffffff;box-shadow:0 0 0 2px #9fd2c4}
+.tlDate{display:inline-block;margin-right:6px;padding:0 6px;border-radius:5px;background:#e4f3ee;color:#085d51;font:700 12px/1.6 "Cascadia Mono","Consolas",monospace}
+.tlNode b{color:var(--ink)}
+.tlBtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.tlBtn{display:grid;place-items:center;height:36px;border-radius:9px;font-size:13.5px;font-weight:700;border:1px solid #d1ddd6;background:#f3f7f5;color:#2c4946}
+.tlBtn.yes{background:#e3f5ef;border-color:#9ed3c2;color:#085d51}
+.tlBtn.no{background:#fbf0ec;border-color:#e5c3b8;color:#8a4532}
+.tlResult{margin:0;padding:9px 12px;border-radius:9px;font-size:13px;font-weight:600;line-height:1.55;background:#e0f2ec;color:#09594d}
+.cmCol.bad .tlResult{background:#f7e9db;color:#834a1a}
+.tlBadgeTop{align-self:flex-start}
+@media(max-width:760px){.tlMock{padding:12px 13px}.tlQ{font-size:14.5px}.tlEmpty{min-height:84px}}
+
+@media(max-width:980px){.brand small,.menu a:nth-child(3),.tools .print{display:none}.map{right:-5%}.heroCopy>p{font-size:15px}.month{padding:30px 26px}.gallery{grid-template-columns:1.15fr 1fr;gap:4%}.switch button{padding:9px 13px}.yearGrid{gap:19px}.support,.lessons{gap:22px}.tabs button{font-size:14px;gap:7px}.tabs button strong{font-size:21px}.expBox{padding:28px 25px;gap:4%}.expBox .switch button{padding:8px 10px}.stat p{font-size:13px}.stat strong{font-size:35px}}
+@media(max-width:760px){:root{scroll-padding-top:65px;--r:15px}.menu{display:none}.brand small{display:inline}.hero .wrap{display:block}.heroCopy{width:100%;padding:36px 0 0}.hero h1{font-size:clamp(39px,8.6vw,54px);margin:16px 0;line-height:1.23}.heroCopy>p{width:100%;max-width:625px}.map{position:relative;right:auto;width:calc(100% + 2 * var(--pad));margin:0 calc(-1 * var(--pad));height:clamp(245px,65vw,345px)}.hero .map:after{background:linear-gradient(180deg,#0a3336,transparent 13%)}.heroLink{display:none}.stats{grid-template-columns:1fr 1fr;gap:24px 0;padding:23px 0}.stat:nth-child(odd){padding-left:0;border:0}.stat:nth-child(even){padding-left:22px;padding-right:0}.stat strong{font-size:32px}.stat p{font-size:12.5px}.quote{display:block;padding-top:25px}.introName{margin-bottom:13px;gap:10px}.introName small,.introName b{display:inline-block;margin-right:8px}.badge{height:34px;width:34px;font-size:15px}.quote p{font-size:17px}.block{padding-block:42px}.desc{font-size:15px}.kicker{font-size:12px}h2{font-size:28px}.month,.support,.lessons,.gallery,.barGrid,.expBox,.expSide,.plan,.privateGrid,.yearGrid{grid-template-columns:1fr;gap:20px}.month{padding:22px 19px;gap:11px}.month .result{margin-top:12px;padding-top:12px}.month h3{font-size:21px;margin-top:5px}.month p,.lesson p,.plan p{font-size:15px}.tabs{margin-top:23px}.tabs button{display:block;text-align:center;font-size:12px;padding:12px 0}.tabs button strong{display:block;margin-bottom:5px}.support{gap:22px;margin-top:26px}.support p{margin-top:5px}.gallery{margin-top:26px}.gallery figcaption{min-height:0;margin-bottom:14px}.dark .switch button{padding:7px 10px;font-size:12px}.module summary{font-size:16px;padding:12px 0}.barGrid{margin-top:20px;gap:13px}.expBox{padding:20px}.expSide{margin-top:23px}.plan{padding:23px 0;gap:9px}.plan .date{font-size:14px}.plan .result b{display:inline;margin-right:10px}.weekly summary{font-size:15px;gap:9px;padding-block:14px}.weekly .num{min-width:79px;font-size:12px;letter-spacing:0}.weekly p{padding:0 0 18px;font-size:14px}.foldHead{flex-wrap:wrap;align-items:flex-end}.foldHead .print{padding:8px 13px}.records{margin-top:18px}.yearNav{gap:5px}.yearNav button{font-size:13px;padding:8px 12px}.yearEntry{padding:12px 0 0}.yearEntry h3{margin-top:6px}.yearEntry p{margin-top:5px}.tools .primary{padding:10px 14px;font-size:13px}.dialogHead{padding:15px 16px}.dialogHead h2{font-size:18px}.dialogHead .primary{padding:8px 12px}.dialogText{padding:12px 17px 20px;font-size:15px}nav .wrap{height:57px}.brand svg{width:30px;height:30px}.brand{font-size:15px;gap:8px}.brand small{font-size:11px;padding-left:7px}.tools{gap:7px}.eyebrow{font-size:12px}footer .row{align-items:flex-start;font-size:12px}footer a{white-space:nowrap}}
+@media(max-width:390px){:root{--pad:16px}.brand small{display:none}.stat strong{font-size:24px;white-space:nowrap}.stat p{font-size:12px}.brand,.tools .primary{font-size:13px}.hero h1{font-size:36px}.tabs button{font-size:11.5px}.month{padding:16px}.stat b{font-size:11.5px;padding-left:4px}.barline{grid-template-columns:37px 1fr 78px}.barline b{font-size:13px}.dialogHead,.dialogHead .tools{gap:6px}.dialogHead h2{font-size:16px}.close,.dialogHead .primary{font-size:12px;padding:8px 10px}.battle .metric{font-size:29px}.battle .row{font-size:13px}.battle small{font-size:12px}.yearNav button{font-size:12px;padding:7px 10px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+@page{size:A4;margin:14mm 15mm}
+@media print{html{font-size:10pt;scroll-behavior:auto}*{color:#143a39!important;box-shadow:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}nav,.tools,.stage:after,dialog,.switch,.tabs,.heroLink,.hint,.foldHead button,.map,.weekly summary:after,.module summary:after,footer a{display:none!important}.wrap{padding:0}.hero,.dark,.tint,footer,body,.month,.privateCard,.expBox,.measure{background:white!important}.hero .wrap{min-height:0}.heroCopy{width:auto;padding:0}.heroCopy>p,.desc{max-width:none;width:100%;font-size:10pt}.hero h1{font-size:27pt;margin:10px 0}.hero h1 br{display:none}.stats{padding:16px 0;grid-template-columns:repeat(4,1fr)}.stat strong{font-size:21pt}.stat b,.stat p,.chartnote,.measure p,.barline b,.barline,.introName small{font-size:8.5pt}.badge{background:#e3eee9}.quote{display:block;padding:12px 0 0}.introName{margin-bottom:7px}.quote p{font-size:11pt}.block{padding:18px 0}.kicker{font-size:9pt}h2{font-size:17pt;margin:5px 0 10px}h3,.month h3,.lesson h3,.yearEntry h3,.summary h3,.expSide h3,.measure h3,.experiment h3{font-size:12pt}.month,.yearGrid,.privateGrid,.support,.lessons,.planList,.plan,.expSide,.expBox,.gallery,.barGrid{display:block!important}.month[hidden],.yearEntry[hidden],.printOnly{display:block!important}.month,.yearEntry,.lesson,.summary,.plan,.measure,.privateCard,.expBox,.expSide>div,.gallery figure,.weekly,.module,.barline,.plan,.barGrid>div{break-inside:avoid;margin:12px 0;padding:7px 0;border:0;border-top:1px solid #bfcfc3;border-radius:0}.yearEntry p,.privateCard p,.summary p,.month p,.month .result,.lesson p,.lesson small,.expSide p,.plan p,.plan .result,.weekly p,.module p,.module summary,.weekly summary,.expBox p,.desc,.privateCard small,.gallery figcaption{font-size:10pt;margin:4px 0;padding:0;border:0;line-height:1.6}.gallery figure{width:75%;margin:auto}.module summary,.weekly summary{font-size:10.5pt}.module,.weekly{margin:3px 0;padding:0}.stage{background:#123535!important}.barline{border:0;padding:0;margin:5px 0}.track{height:8px}.barGrid{display:grid!important;grid-template-columns:1fr 1fr;gap:22px}.barline{grid-template-columns:34px 1fr 62px;gap:3px}.battle .metric{font-size:19pt}.lesson .id,.num,.month small,.tiny,figcaption{font-size:9pt}.kicker,h2,h3,.desc,.foldHead{break-after:avoid}.weekly p{padding-left:0}.plan .date{font-size:10pt}.records{margin-top:10px}.stat{padding-left:12px}.module details,.weekly details{display:block}footer{padding:14px 0;font-size:9pt}p{orphans:2;widows:2}}
+
+@media(min-width:761px){.hero .map:after{background:linear-gradient(90deg,#0a3336,transparent 21%,transparent 91%,#0a3336)}}
+.protos{display:grid;grid-template-columns: .95fr 1.1fr;gap:5%;align-items:center;border-top:1px solid var(--line);padding-top:42px;margin-top:42px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:13px;background:#0b1b1d;padding:19px;border-radius:21px;max-width:475px}
+.cropWrap{display:flex;flex-direction:column;gap:7px;min-width:0}.crop{position:relative;aspect-ratio:390/844;overflow:hidden;border-radius:10px;background:#0e2324}.crop img{position:static;width:100%;height:100%;object-fit:cover;display:block}.cropCap{align-self:center;padding:2px 10px;border-radius:99px;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:#e7f3ef;background:#16383a}
+.ideas h3{font-size:clamp(21px,2vw,31px);margin:9px 0 13px}.ideas p{line-height:1.9}.ideas .switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:22px 0 12px}.ideas .switch button{padding:9px 8px;font-size:13px;white-space:nowrap}.pcap{font-size:15px;color:var(--teal);font-weight:bold}.ideas .chartnote{font-size:14px}
+@media(max-width:760px){.protos{grid-template-columns:1fr;gap:19px;margin-top:26px;padding-top:24px}.pairs{grid-row:2;margin:auto;width:100%;padding:12px;gap:10px}.ideas .switch{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:15px}.ideas .switch button{padding:8px 6px;font-size:12.5px}.ideas p{font-size:15px}.map svg text:not(:last-child){font-size:20px}.ideas .chartnote{font-size:14px}}
+@media print{.protos{display:grid;grid-template-columns:210px 1fr;gap:20px;break-inside:avoid;margin-top:16px;padding:8px 0}.pairs{padding:6px;gap:5px;border-radius:8px}.ideas p,.pcap,.ideas .chartnote{font-size:10pt;margin:6px 0}.ideas h3{font-size:13pt;margin:6px 0}}
+
+
+
+h2,h3{text-wrap:balance}.hero .wrap{overflow:visible}.month{gap:4%}.monthLeft,.monthRight{min-width:0}
+@media (min-width:761px) and (max-width:1000px){.hero .map{width:59%;right:-4%}.map svg{height:100%}.hero h1{font-size:clamp(39px,5.35vw,53px)}}
+@media (max-width:760px){.month{gap:8px}.monthRight p{margin-bottom:3px}.map svg text:not(:last-child){font-size:21px}}
+@media (max-width:360px){.hero h1{font-size:34px}.map svg text:not(:last-child){font-size:21.5px}}
+@media print{.hero .wrap{overflow:visible}.month{display:block!important}.monthRight p{margin:0}.protos .switch{display:none!important}}
+
+/* 互动内容在本机运行，原版入口单独打开。 */
+.menu{gap:clamp(12px,2.1vw,29px)}.menu a{white-space:nowrap}.menu a[href="#play"]{color:var(--teal);font-weight:700}.heroActions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:24px}
+.heroActions .heroLink{margin:0}.jump,.quickPlay,.gameLinks>*{display:inline-flex;align-items:center;gap:8px;font-weight:600;border-radius:50px;line-height:1.4;font-size:14px;padding:13px 21px;background:var(--lime);color:var(--ink)}.jump:hover,.gameLinks a:hover{background:#e9ffb5}.quickPlay{color:var(--teal);margin:13px 0 0;padding:6px 0;border-radius:0;border-bottom:1px solid currentColor;background:transparent}.heroActions svg{width:14px;height:14px;fill:currentColor}
+.harbor{display:grid;margin:36px 0 0;grid-template-columns:1.25fr 1fr;gap:5%;align-items:center;position:relative;padding:clamp(26px,3.4vw,51px) clamp(26px,4.6vw,68px);color:#f8f6ef;border-radius:24px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 85% 5%,#23596a,transparent 43%),radial-gradient(ellipse at 0 110%,#12484a,transparent 59%),#081f2b}
+.harbor:before{content:"";position:absolute;inset:0 0 0 35%;background:radial-gradient(1.4px 1.4px at 9px 31px,#c9f8ff95,transparent),radial-gradient(1.7px 1.7px at 50px 70px,#ffebbe78,transparent);background-size:67px 103px,127px 89px;mask-image:linear-gradient(90deg,transparent,#000 75%);z-index:-1}
+.story{max-width:530px}.story .num{color:var(--gold);font-size:13px}.story h2{font-size:clamp(34px,4vw,55px);margin:9px 0 3px;letter-spacing:.01em}
+.story p{line-height:1.88;color:#d2e6e7;font-size:15px;margin-top:13px}.story .gameLead{font-size:clamp(17px,1.6vw,21px);color:var(--lime);line-height:1.55;margin:0 0 21px}.story b{color:#fff2d2}
+.gameLinks{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin:24px 0 0}.gameLinks>*{padding:11px 17px;font-size:14px}.gameLinks button{border:1px solid #90b1b4;color:white;background:transparent}.gameLinks button:hover{background:#345a61}.trip{margin:24px 0 0;border-top:1px solid #bdd5cc40;padding:17px 0 0}.trip p{font-size:14px;margin-top:2px}.trip b{font-size:14px;color:#ffc17f}
+.arcade{max-width:352px;width:100%;margin:auto;box-shadow:0 18px 51px #0008,0 0 0 2px #926435,0 0 0 4px #071218;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#183a49,#081d29);user-select:none}
+.machine{position:relative;aspect-ratio:948/1248;cursor:pointer;isolation:isolate;overflow:hidden;touch-action:manipulation}
+.cabinet{position:absolute;inset:0;background:url("assets/cabinet.webp") center top/100% auto no-repeat;z-index:-1}
+.cells{position:absolute;top:47.15%;height:50.45%;left:14.65%;width:70.7%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)}
+.cells span{display:grid;place-items:center;position:relative;border-radius:11%;overflow:hidden}
+.cells i,.reward i{width:85%;aspect-ratio:1/1;display:block;background:url("assets/collectibles-key.webp") 0 0/300% 200% no-repeat;filter:drop-shadow(0 2px 1px #66352355)}
+.reward{display:none;position:absolute;top:0;inset-inline:0;height:41.5%;align-items:center;justify-content:center;flex-direction:column;gap:3%;background:radial-gradient(ellipse at center,#155776e6,#041426d9);color:#ffedbd;border-bottom:1px solid #ffc974}
+.reward i{width:28%;filter:drop-shadow(0 0 11px #ffd36399)}.reward b{font-size:clamp(18px,2vw,24px);line-height:1.3;letter-spacing:.06em;text-shadow:0 2px 4px #0008}
+.reward b:before,.reward b:after{content:"✦";margin:0 12px;font-size:.6em;vertical-align:.24em;color:#ffbf67}
+.landed .reward{display:flex;animation:unveil .38s ease-out both}
+@keyframes unveil{from{opacity:0;transform:translateY(-7%)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.landed .reward{animation:none}}
+@media print{.landed .reward{display:none}}
+.cells i.spinning{filter:blur(1px);animation:roll .08s linear infinite}
+@keyframes roll{from{transform:translateY(-28%)}to{transform:translateY(35%)}}
+.landed .cells span:nth-child(n+4):nth-child(-n+6){box-shadow:inset 0 0 0 3px #ffbc3d,inset 0 0 15px #ffcd4988}
+.landed .cells span:nth-child(n+4):nth-child(-n+6) i{animation:find .48s ease-out}
+@keyframes find{0%{transform:scale(.68)}55%{transform:scale(1.14)}100%{transform:scale(1)}}
+.hud,.operate,.signals{display:flex;justify-content:center;gap:13px;align-items:center}.hud{border-top:1px solid #c38b3a;color:#ffdfa6;font-size:15px;line-height:1.5;padding:12px 0 10px}.signals{gap:5px}.signals i{width:8px;height:8px;display:block;border-radius:100%;background:#496265}.signals .on{background:#ffcf76;box-shadow:0 0 8px #ffe2ab80}
+.operate{padding:0 0 16px;gap:11px}.operate button{height:44px;font-weight:bold;border-radius:24px}.operate #takeoff{background:linear-gradient(#ffb56c,#ff8052);color:#391d17;width:59%;box-shadow:inset 0 0 0 1px #ffdc9a,0 3px 0 #8f4b28;letter-spacing:1px}.operate #takeoff:hover{filter:brightness(1.1)}.operate #takeoff:active{transform:translateY(2px)}.operate #rate{width:47px;color:white;border:1px solid #728e93;background:#183948}.operate button:focus-visible{outline-color:white}
+#comparison{width:min(710px,94vw)}.versions{display:flex;gap:16px;padding:0 20px;justify-content:center}.versions figure{flex:1;text-align:center;min-width:0}.versions img{display:block;max-height:57dvh;max-width:100%;margin:auto;border-radius:7px}.versions figcaption{font-weight:bold;line-height:1.55;margin:10px 0 7px}#comparison>p{padding:14px 25px 20px;font-size:14px;color:var(--mute)}#comparison .dialogHead{z-index:1}
+.shareNav{margin-top:26px}.sharing,.replay{background:#e5ece2;border-radius:var(--r);padding:clamp(20px,2.6vw,35px);margin-top:18px;border:1px solid #d4dfd3}
+.sharing{display:grid;grid-template-columns:1fr 1.12fr;gap:5%;align-items:start}
+.sharing p,.replay p,.sharing li{font-size:15px;color:#385753;margin-top:9px;line-height:1.85}.sharing a{display:inline-block;margin-top:16px;font-size:14px;color:#046558;font-weight:bold}.sharing ol{padding-left:1.25em;margin:10px 0 0}.sharing li::marker{color:var(--teal);font-weight:bold}.sharing>div+div{border-left:1px solid #becdc5;padding-left:7%}.takeNotes,#moreQ{border:1px solid #9fb7a9;color:var(--teal);border-radius:22px;padding:6px 13px;background:#fffef9;font-size:14px;font-weight:600;white-space:nowrap}
+.replay{margin:27px 0 12px}.replay h3{margin:8px 0}.sides{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:18px 0 0}.pick{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;border-radius:14px;border:1px solid var(--line);padding:19px 10px;background:#fffef9;line-height:1.6}.pick b{font-size:18px}.pick span{font-size:14px;color:var(--mute)}.pick strong{font-size:14px;color:var(--teal);margin-top:4px}.pick.best,.pick:hover:not([aria-disabled]){border-color:#087666;background:#f6ffe1}.pick[aria-disabled]{cursor:default}#verdict:not(:empty){margin:16px 0 0;font-weight:bold;font-size:15px}.replay .chartnote{font-size:13px;margin:12px 0 0}.shareNav button{white-space:nowrap}
+@media(max-width:1070px){.menu{gap:16px}.menu a[href="#next"]{display:none}.story p{font-size:14px}.harbor{padding:30px}.trip{margin-top:14px;padding-top:10px}.gameLinks{margin-top:15px}.gameLinks>*{font-size:13px;padding:10px 13px}}
+@media (max-width:850px){.harbor{padding:24px;gap:4%}.menu a[href="#screens"]{display:none}.gameLinks{gap:7px}.gameLinks>*{padding:9px 11px}.trip p{font-size:13px}.heroActions{gap:14px}.heroActions a{font-size:13px}}
+@media(max-width:760px){
+.heroActions{margin-top:17px}.heroActions .heroLink{display:flex;gap:6px}.heroActions .heroLink span{display:none}.jump{padding:11px 16px}.harbor{grid-template-columns:1fr;gap:0;padding:22px 20px 26px;margin:24px 0;border-radius:16px}
+.story{display:contents}.story .num{font-size:12px}.story h2{font-size:32px;margin-top:6px}.story .gameLead{font-size:16px;margin-bottom:0}.arcade{grid-row:4;margin:17px auto 8px;max-width:318px}.trip{grid-row:5;border:none;margin:2px 0}.gameLinks{grid-row:6;margin-top:12px;gap:9px}.gameLinks>*{padding:10px 12px}.story p{font-size:15px}.trip p{font-size:14px}.versions{padding:0 10px;gap:9px}.versions figcaption{font-size:11px}.versions img{max-height:none}#comparison>p{padding:11px 16px 19px}
+.sharing{grid-template-columns:1fr;gap:16px}.sharing>div+div{border:0;border-top:1px solid #becdc5;padding:14px 0 0}.sharing a{margin-top:8px}.shareNav{display:grid;grid-template-columns:1fr 1fr;gap:8px}.shareNav button{font-size:14px;padding:9px}.sides{gap:8px}.pick{padding:13px 5px}.pick span,.pick strong{font-size:12px}.pick b{font-size:15px}.replay{padding:16px}.replay h3{font-size:19px}.replay .num{font-size:12px;letter-spacing:0}.replay .row{gap:5px}.replay .chartnote{font-size:12px}
+}
+@media(max-width:370px){.heroActions{gap:12px}.heroActions .heroLink{font-size:12px}.jump{padding:10px 12px}.harbor{padding-inline:15px}.gameLinks>*{font-size:12px;padding:10px 9px}.hud{font-size:14px}.trip p{font-size:13px}.replay{padding-inline:11px}#moreQ{padding:5px 10px;font-size:12px}.pick b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.cells i{animation:none!important}}
+@media print{.heroActions,.quickPlay,.gameLinks,.operate,.hud,.trip,.replay,.shareNav,.takeNotes,.sharing a{display:none!important}.harbor{margin:18px 0 0;padding:12px 0;display:grid;grid-template-columns:1fr 172px;background:white;break-inside:avoid}.harbor:before{display:none}.story{display:block}.story h2{font-size:19pt}.story p,.story .gameLead,.sharing p,.sharing li{font-size:10pt;line-height:1.6;margin-top:6px}.arcade{grid-row:auto}.sharing,.sharing[hidden]{display:block!important;margin:9px 0;padding:6px 0;border:0;border-top:1px solid var(--line);border-radius:0;break-inside:avoid;background:white}.sharing>div+div{padding:0;border:0;margin-top:7px}.sharing ol{margin-top:0}.sharing li{margin:1px 0}}
+
+
+body.locked{overflow:hidden}
+#lockGate{position:fixed;inset:0;z-index:99;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 80% 10%,#195658 0%,#0a3336 52%,#062225 100%);font:15px/1.6 "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;color:#123535}
+#lockGate .lcard{width:min(420px,100%);background:#f8f6ef;border-radius:22px;padding:34px 30px 30px;box-shadow:0 24px 70px #0000004d,0 0 0 1px #daf48330}
+#lockGate .lbrand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:15px;color:#123535}
+#lockGate .lbrand svg{width:34px;height:34px;flex:none}
+#lockGate .lbrand small{font-size:12px;font-weight:500;color:#526966;border-left:1px solid #cfd8cd;padding-left:10px}
+#lockGate h1{margin:22px 0 8px;font-size:24px;line-height:1.35;letter-spacing:-.02em}
+#lockGate .lsub{margin:0 0 22px;color:#526966;font-size:14px}
+#lockGate label{display:block;font-size:12.5px;font-weight:600;color:#3c5553;margin-bottom:7px}
+#lockGate .lfield{position:relative;display:flex;align-items:center}
+#lockGate input{width:100%;height:46px;padding:0 64px 0 14px;border-radius:12px;border:1.5px solid #c3cfc8;background:#fffef9;color:#123535;font:16px "Cascadia Mono","Consolas","Microsoft YaHei",monospace;letter-spacing:.04em;outline:none;transition:border-color .15s,box-shadow .15s}
+#lockGate input:focus{border-color:#087666;box-shadow:0 0 0 3px #08766622}
+#lockGate .ltoggle{position:absolute;right:10px;border:0;background:none;color:#087666;font:600 13px "Microsoft YaHei",sans-serif;padding:6px 8px;cursor:pointer;border-radius:8px}
+#lockGate .ltoggle:hover{background:#e4efec}
+#lockGate .lsubmit{margin-top:14px;width:100%;height:46px;border:0;border-radius:99px;background:#123535;color:#f8f6ef;font:600 15px "Microsoft YaHei",sans-serif;cursor:pointer;transition:background .15s,transform .08s}
+#lockGate .lsubmit:hover{background:#087666}
+#lockGate .lsubmit:active{transform:translateY(1px)}
+#lockGate .lmsg{min-height:22px;margin:12px 0 0;font-size:13px;color:#b03a2e}
+#lockGate .lfoot{margin:18px 0 0;padding-top:14px;border-top:1px solid #dfe6de;font-size:12px;color:#6c807c;display:flex;justify-content:space-between;gap:10px}
+</style></head><body id="top" class="locked">
+    <div id="lockGate" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+  <div class="lcard">
+    <div class="lbrand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0c4040"/><path d="M6 28L16 12L22 21L26 15L35 28" fill="none" stroke="#dcf795" stroke-width="2.7" stroke-linejoin="round"/><circle r="2.4" cx="26" cy="9" fill="#ffbe73"/></svg>
+      <span>黄文渊</span>
+      <small>2026 年度工作总结</small>
+    </div>
+    <h1 id="lockTitle">请输入访问密码</h1>
+    <p class="lsub">输入密码后直接进入查看完整报告。</p>
+    <form id="unlockForm" autocomplete="off">
+      <label for="pwd">访问密码</label>
+      <div class="lfield">
+        <input id="pwd" type="password" inputmode="text" autocomplete="off" spellcheck="false" placeholder="输入密码立即进入" required autofocus>
+        <button type="button" class="ltoggle" id="togglePwd" aria-label="显示密码">显示</button>
+      </div>
+      <button type="submit" class="lsubmit" id="submitBtn">进入查看</button>
+      <p class="lmsg" id="msg" role="status" aria-live="polite"></p>
+    </form>
+    <div class="lfoot">
+      <span>内部授权查看</span>
+      <span>2026.09 — 12</span>
+    </div>
+  </div>
+</div>
+    <div id="reportApp" hidden>
+    <nav aria-label="年度总结目录"><div class="wrap row"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0c4040"/><path d="M6 28L16 12L22 21L26 15L35 28" fill="none" stroke="#dcf795" stroke-width="2.7" stroke-linejoin="round"/><circle r="2.4" cx="26" cy="9" fill="#ffbe73"/></svg>黄文渊 <small>技术一群</small></a><div class="menu"><a href="#pillars">主要工作</a><a href="#play">星港寻宝</a><a href="#cases">问题复盘</a><a href="#screens">核心页面</a><a href="#ideas">L1KT 探索</a><a href="#journal">工作记录</a></div><div class="tools"><button id="print" class="print">打印</button></div></div><div id="progress"></div></nav>
+    <main><header class="hero"><div class="wrap"><div class="heroCopy"><div class="eyebrow">2026 年度工作总结　·　技术一群</div><h1>入职 116 天，参与 4 个业务，<br>交出 <em>7 个核心页面</em></h1><p>9 月 3 日入职至今，跟着团队做宝箱、金沙和计划站的日常开发；年底完成横版 7 个核心页面开发和安装包瘦身，期间也做了《星港寻宝》小游戏和 L1KT 调研。</p><div class="heroActions"><a class="jump" href="#play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1L15 8L3 15Z"/></svg>试玩星港寻宝</a><a class="heroLink" href="#ideas"><span>↓</span>看 L1KT 想法</a></div></div><div class="map" aria-hidden="true"><svg viewBox="0 0 748 520" preserveAspectRatio="xMidYMid slice">
+    <defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M0 6L6 0M-1 1L1 -1M5 7L7 5" fill="none" stroke="#95c9a5" stroke-width=".75"/></pattern>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe6ab"/><stop offset="1" stop-color="#efa66d"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0a3336"/><stop offset=".6" stop-color="#205251"/></linearGradient>
+    <g id="pine" fill="#0a3034"><path d="M0 0V-27M0-15L-7-7H7L0-15M-6-13H6L0-22Z M-4-19H4L0-27Z" stroke="#0b3434" stroke-width="1.35"/></g></defs>
+    <rect width="800" height="520" fill="url(#sky)"/><circle cx="80" cy="45" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="163" cy="92" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="246" cy="81" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="329" cy="12" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="412" cy="37" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="495" cy="156" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="578" cy="65" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="661" cy="68" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="129" cy="13" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="212" cy="52" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="295" cy="33" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="378" cy="108" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="461" cy="125" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="544" cy="84" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="627" cy="137" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="95" cy="132" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="178" cy="69" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="261" cy="100" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="344" cy="73" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="427" cy="140" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="510" cy="149" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="593" cy="100" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="676" cy="145" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="144" cy="132" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="227" cy="61" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="310" cy="84" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="393" cy="49" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="476" cy="108" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="559" cy="109" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="642" cy="52" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="110" cy="89" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="193" cy="68" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="276" cy="141" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="359" cy="156" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="442" cy="113" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="525" cy="12" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="608" cy="157" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="691" cy="92" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="159" cy="121" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="242" cy="92" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/><circle cx="325" cy="157" r="1.3" fill="#e3f1ba" opacity="0.19"/><circle cx="408" cy="12" r="0.7" fill="#e3f1ba" opacity="0.29000000000000004"/><circle cx="491" cy="113" r="0.7" fill="#e3f1ba" opacity="0.39"/><circle cx="574" cy="156" r="0.7" fill="#e3f1ba" opacity="0.49000000000000005"/>
+    <g fill="none" stroke="#9cbcaf" stroke-opacity=".21"><circle cx="338" cy="167" r="101"/><circle cx="338" cy="167" r="128"/><circle cx="338" cy="167" r="152"/><path d="M207 132H381 M278 115H417 M340 105H454 M210 151H309"/></g>
+    <circle cx="338" cy="167" r="75" fill="url(#sun)"/><path d="M203 146H307M373 117H416M297 123H323M286 154H326" stroke="#ffecd0" stroke-width="2" stroke-opacity=".64"/>
+    <path d="M-40 314 73 266 119 283 239 172 282 208 338 142 404 189 507 96 543 139 577 116 619 164 698 116 820 144 V570 H-40Z" fill="#377773" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><path d="M239 172 282 208 250 200 242 212 207 209Z M338 142 404 189 357 174 351 186 332 168 312 174Z M507 96 543 139 522 125 510 132 492 119 459 140Z" fill="#abcbb1" opacity=".78"/><path d="M-40 340 90 343 176 282 230 301 355 198 401 234 455 209 554 171 615 189 710 157 820 207 V570 H-40Z" fill="#286660" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><path d="M-40 340 90 343 176 282 230 301 355 198 401 234 455 209 554 171 615 189 710 157 820 207 V570 H-40Z" fill="url(#hatch)" opacity=".25"/><path d="M-40 416 83 369 199 319 257 333 307 298 392 296 501 205 536 242 596 222 688 264 820 214 V570 H-40Z" fill="#1b5653" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><path d="M-40 450 94 408 166 416 261 370 346 403 477 278 546 304 651 238 820 271 V570 H-40Z" fill="#164c4b" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><path d="M-40 503 78 427 214 453 308 412 383 426 467 371 535 328 592 357 690 300 820 314 V570 H-40Z" fill="#103f42" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><path d="M-40 503 78 427 214 453 308 412 383 426 467 371 535 328 592 357 690 300 820 314 V570 H-40Z" fill="url(#hatch)" opacity=".25"/><path d="M-40 560 130 469 235 492 306 452 364 461 487 403 533 428 638 381 750 401 820 432 V570 H-40Z" fill="#0c3639" stroke="#83b298" stroke-width=".75" stroke-opacity=".33"/><use href="#pine" transform="translate(23 436) scale(1.0)"/><use href="#pine" transform="translate(79 442) scale(1.3125)"/><use href="#pine" transform="translate(100 468) scale(1.625)"/><use href="#pine" transform="translate(116 469) scale(1.9375)"/><use href="#pine" transform="translate(126 475) scale(2.25)"/><use href="#pine" transform="translate(340 458) scale(1.0)"/><use href="#pine" transform="translate(371 470) scale(1.3125)"/><use href="#pine" transform="translate(408 465) scale(1.625)"/><use href="#pine" transform="translate(420 461) scale(1.9375)"/><use href="#pine" transform="translate(430 454) scale(2.25)"/><use href="#pine" transform="translate(502 429) scale(1.0)"/><use href="#pine" transform="translate(523 423) scale(1.3125)"/><use href="#pine" transform="translate(551 452) scale(1.625)"/><use href="#pine" transform="translate(589 414) scale(1.9375)"/><use href="#pine" transform="translate(604 405) scale(2.25)"/><use href="#pine" transform="translate(610 411) scale(1.0)"/><use href="#pine" transform="translate(638 422) scale(1.3125)"/><use href="#pine" transform="translate(665 393) scale(1.625)"/><use href="#pine" transform="translate(680 411) scale(1.9375)"/><use href="#pine" transform="translate(737 392) scale(2.25)"/><path d="M-10 486Q94 479 142 449T157 388C177 360 217 396 243 373S213 332 301 298C347 280 345 337 406 312S357 272 447 218C478 201 526 233 537 198S503 180 569 120" fill="none" stroke="#13463f" stroke-opacity=".78" stroke-width="10"/><path d="M-10 486Q94 479 142 449T157 388C177 360 217 396 243 373S213 332 301 298C347 280 345 337 406 312S357 272 447 218C478 201 526 233 537 198S503 180 569 120" fill="none" stroke="#e1f992" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/>
+    <path d="M569 120V49" stroke="#e7ff98" stroke-width="2.8"/><path d="M570 49Q580 43 596 52T623 52L617 65L623 80Q613 87 596 79T570 76Z" fill="#e2fa89"/><circle cx="157" cy="388" r="16" fill="#dcf793" opacity=".19"/>
+        <circle cx="157" cy="388" r="8" fill="#153e3b" stroke="#e7ff98" stroke-width="4"/>
+        <text x="143" y="363" fill="#fbffec" font-size="16.5" font-family="Microsoft YaHei, sans-serif" font-weight="600" stroke="#104144" stroke-width="4" paint-order="stroke" stroke-linejoin="round">09  宝箱试岗</text><circle cx="301" cy="298" r="16" fill="#dcf793" opacity=".19"/>
+        <circle cx="301" cy="298" r="8" fill="#153e3b" stroke="#e7ff98" stroke-width="4"/>
+        <text x="287" y="273" fill="#fbffec" font-size="16.5" font-family="Microsoft YaHei, sans-serif" font-weight="600" stroke="#104144" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10  计划站与 Phone</text><circle cx="447" cy="218" r="16" fill="#dcf793" opacity=".19"/>
+        <circle cx="447" cy="218" r="8" fill="#153e3b" stroke="#e7ff98" stroke-width="4"/>
+        <text x="433" y="193" fill="#fbffec" font-size="16.5" font-family="Microsoft YaHei, sans-serif" font-weight="600" stroke="#104144" stroke-width="4" paint-order="stroke" stroke-linejoin="round">11  金沙版</text><circle cx="569" cy="120" r="16" fill="#dcf793" opacity=".19"/>
+        <circle cx="569" cy="120" r="8" fill="#153e3b" stroke="#e7ff98" stroke-width="4"/>
+        <text x="459" y="95" fill="#fbffec" font-size="16.5" font-family="Microsoft YaHei, sans-serif" font-weight="600" stroke="#104144" stroke-width="4" paint-order="stroke" stroke-linejoin="round">12  横版大厅</text>
+    <g fill="none" stroke="#9fc5ad" stroke-width="1.3" opacity=".66"><path d="M126 169q8-7 16 0q8-7 16 0M165 140q6-4 12 0q6-4 12 0M105 139q4-4 9 0q4-4 9 0"/><path d="M455 465h149M455 461v8m30-8v8m30-8v8m30-8v8m30-8v8m30-8v8"/></g><text x="454" y="489" fill="#a6c7b6" font-size="11" letter-spacing="2" font-family="Consolas,monospace">2026  /  09 — 12</text></svg></div></div></header><div class="wrap">
+    <div class="stats"><div class="stat"><strong>7<b>个</b></strong><p>横版新界面核心页面交付</p></div><div class="stat"><strong>27.11<b>MB</b></strong><p>Daniel 34.65M 后续压 −7.54M</p></div><div class="stat"><strong>省 84%<b></b></strong><p>转盘请求 104 → 17 次</p></div><div class="stat"><strong>648<b>次</b></strong><p>9 月以来 4 仓代码提交</p></div></div><div class="quote"><div class="introName"><span class="badge">黄</span><div><b>黄文渊</b><small>2026.09.03 — 12.27</small></div></div><p>这三个多月下来，我的做法比较简单：做页面时多走一步，看切出去回来能不能接着操作；修问题时多查一层，看前端展示和后台记录能不能对上；有新想法时，尽量先做个小 Demo 出来，方便大家一起看、一起讨论。</p></div></div><section class="wrap block" id="pillars"><div class="kicker">01　/　项目总览</div><h2>入组三个多月，参与的 6 块项目与分工</h2><p class="desc">按角色边界列清楚：哪些是负责开发、哪些是和同事一起参与、哪些是独立做的小探索。</p><article class="projHero"><div class="pHead"><h3>横版新界面开发 & 安装包瘦身</h3><span class="pBadge">负责 7 个页面 · 安装包瘦身</span></div><div class="pNums"><div><strong>7 个</strong><span>横版核心页面开发交付</span></div><div><strong>27.11 MB</strong><span>Daniel 34.65M 基线上续压 −7.54M</span></div><div><strong>省 84%</strong><span>转盘打开请求 104 → 17 次</span></div></div><div class="pCols"><div><h4>主要工作</h4><ul><li>完成登录、翻书公告、30 天签到、幸运骰子、活动中心、悬浮入口、免费转盘 7 个页面的开发与交接</li><li>配合测试按不同机型复测多语言、横屏键盘、慢网、黑屏和发热问题</li><li>12 月 27 日在 Daniel 拆包的基础上，继续给安卓安装包做了两轮无损瘦身和弱网断网自动重连</li></ul></div><div><h4>实测成果</h4><ul><li>转盘首次打开少发 84% 请求、流量省 74%；再次打开活动中心不再重复下载图片</li><li>全站 643 张在用图片瘦身约 24%（34.93 MB → 26.65 MB），页面加载更轻快</li><li>安卓安装包从 34.65 MB 继续压到 27.11 MB（本地原生构建 27.47 MB），升级 1.0.5 并合入开发主线</li><li>荣耀真机完成覆盖升级、5 个资源包弱网/断网恢复和核心动画回归测试</li></ul></div></div></article><div class="projGrid"><article class="projCard"><div class="pHead"><h3>宝箱竖版 & 运营后台</h3><span class="pBadge">参与功能与修复</span></div><div class="pNums"><div><strong>280 次</strong><span>主仓代码提交</span></div><div><strong>36 小时</strong><span>避免已充值用户被误锁</span></div></div><div class="pCols"><div><h4>主要工作</h4><p>做了付款二维码保存和指引、游客注册切号、新人奖励防重复领取、代理报表导出和多语言公告后台</p></div><div><h4>结果与进展</h4><p>修好 302 活动缓存问题：上游数据没准备好时不写死缓存，防止已充值用户被误锁 36 小时</p></div></div></article><article class="projCard"><div class="pHead"><h3>金沙私有版</h3><span class="pBadge">与 Daniel 等同事共同参与</span></div><div class="pNums"><div><strong>18 个</strong><span>收款通道适配</span></div><div><strong>246 次</strong><span>代码提交</span></div></div><div class="pCols"><div><h4>主要工作</h4><p>和同事一起参与独立上线、当地规则与 VIP/签到适配、支付前二次确认和联调对账</p></div><div><h4>结果与进展</h4><p>完成 18 个收款通道适配与多轮联调，理清订单、余额流水和奖励记录分开核对的办法</p></div></div></article><article class="projCard"><div class="pHead"><h3>计划站 & Phone 数据服务</h3><span class="pBadge">参与迁移与接口</span></div><div class="pNums"><div><strong>37.5 万</strong><span>存量用户资料同步</span></div><div><strong>48 + 5 期</strong><span>开奖核对与连续跟测</span></div></div><div class="pCols"><div><h4>主要工作</h4><p>参与计划站环境迁移、聊天切换和开奖判奖，接通 Phone 三类开奖和大发钱包查单</p></div><div><h4>结果与进展</h4><p>把“开奖采集”和“用户登录”拆开监控，避免开奖一卡把正常登录也拖住（两仓 122 次提交）</p></div></div></article><article class="projCard"><div class="pHead"><h3>Home5 选型 &《星港寻宝》</h3><span class="pBadge">独立原型 · 公开试玩</span></div><div class="pNums"><div><strong>6 套</strong><span>可点击首页方案</span></div><div><strong>11.2 秒</strong><span>小游戏首次打开</span></div></div><div class="pCols"><div><h4>主要工作</h4><p>9 月 12 日做了 6 套可切换对比的首页方案；9 月 14 日做了动态大厅评审稿</p></div><div><h4>结果与进展</h4><p>9 月 17 日把《星港寻宝》拆成独立试玩链接，固定前三局演示，方便大家直接体验讨论</p></div></div></article><article class="projCard span2"><div class="pHead"><h3>L1KT 调研</h3><span class="pBadge">方向与出题调研</span></div><div class="pNums"><div><strong>1 条</strong><span>时间线已进开发</span></div><div><strong>728 场</strong><span>历史出题数据回测</span></div></div><div class="pCols"><div><h4>主要工作</h4><p>10 月提出「新增事件时间线」建议；12 月拿 728 场真实数据调研怎么出题更有悬念，并做 12/20 票房复盘</p></div><div><h4>结果与进展</h4><p>时间线已进入 BTC 事件线开发；出题改成“比涨幅”将无脑选热门正确率从 93.3% 降到 45.2%，并修好脚本跨年问题</p></div></div></article></div><p class="chartnote">提交数按 4 个业务仓库 2026.09.01 — 12.27 本人非合并提交统计（共 648 次，仅反映投入）；业务大盘成绩由团队与核心负责人共同推进。</p></section><section class="wrap block rule" id="path"><div class="kicker">02　/　时间脉络 · 09—12 月</div><h2>从试岗到日常交付的四个阶段</h2><p class="desc">9 月从宝箱试岗和游戏原型起步，10 月参与计划站与 Phone 数据服务，11 月和同事一起参与金沙上线，12 月完成横版 7 个核心页面开发、缓存问题修复、安装包瘦身和 L1KT 实测复盘。</p><a class="quickPlay" href="#play">直接试玩《星港寻宝》 ↓</a><div class="tabs" role="group" aria-label="按月份查看"><button data-switch="month" data-pos="0" aria-pressed="true" data-caption=""><strong>09</strong>宝箱与试玩</button><button data-switch="month" data-pos="1" aria-pressed="false" data-caption=""><strong>10</strong>计划站与 Phone</button><button data-switch="month" data-pos="2" aria-pressed="false" data-caption=""><strong>11</strong>金沙宝箱</button><button data-switch="month" data-pos="3" aria-pressed="false" data-caption=""><strong>12</strong>横版新界面</button></div><div aria-live="polite"><article class="month" data-panel="month" data-pos="0"><div class="monthLeft"><small>09 月　/　宝箱与试玩</small><h3>从日常需求到小游戏试玩</h3><p>试岗做了邀请返利演示页，画了一版新手引导草图。</p></div><div class="monthRight"><p>做了付款二维码保存、三级返佣报表和导出，逐条核对历史差额。</p><p class="result">做了《星曜会客厅》原型和《星港寻宝》独立试玩链接。</p></div></article><article class="month" data-panel="month" data-pos="1" hidden><div class="monthLeft"><small>10 月　/　计划站与 Phone</small><h3>开奖晚了，也能正常登录</h3><p>参与接入三类开奖采集，调整计划站倒计时和判奖推送。</p></div><div class="monthRight"><p>把开奖和登录监控拆开，互不拖累；给 L1KT 提了「事件时间线」。</p><p class="result">核对 48 期无漏期，切换后跟测 5 期自然开奖均正常。</p></div></article><article class="month" data-panel="month" data-pos="2" hidden><div class="monthLeft"><small>11 月　/　金沙宝箱</small><h3>和 Daniel 等同事一起上线</h3><p>清理当地不适用入口，调整客服、钥匙和奖励去向。</p></div><div class="monthRight"><p>参与适配 VIP、30 天签到补签和 18 个收款通道，加支付二次确认。</p><p class="result">配合完成登录、绑定、上分和流水对账。</p></div></article><article class="month" data-panel="month" data-pos="3" hidden><div class="monthLeft"><small>12 月　/　横版新界面</small><h3>7 页交付与安装包瘦身</h3><p>完成横版 7 个核心页面的开发、交接和多机型复测。</p></div><div class="monthRight"><p>修好 302 缓存误锁问题；在 Daniel 拆包后继续压安装包到 27.11 MB。</p><p class="result">完成 L1KT 12/20 票房复盘和新版核对脚本。</p></div></article></div><div class="harbor" id="play">
+    <div class="story">
+     <div class="num">2026.09.17　/　GODOT 独立试玩</div>
+     <h2>星港寻宝</h2>
+     <p class="gameLead">9 月做的独立试玩小游戏，点右边橙色按钮玩三局。</p>
+     <p>9 月 14 日做出原型，17 日拆成独立链接（冷启动约 <b>11.2 秒</b>）。前三局固定为解锁星图、发现新行星、完成跃迁，方便大家直接体验讨论。</p>
+     <div class="gameLinks"><button id="compare">看原型与发布版</button><a href="https://star-harbor-demo.tranvansang271106.chatgpt.site/?game=star-harbor" target="_blank" rel="noopener noreferrer">联网玩原版 ↗</a></div>
+     <div class="trip"><b>年报离线体验</b><p>点「开始探索」玩三局，支持调速。</p></div>
+    </div>
+    <div class="arcade">
+     <div class="machine" aria-hidden="true">
+       <div class="cabinet"></div>
+       <div class="cells"></div><div class="reward"><i></i><b></b></div>
+     </div>
+     <div class="hud"><div class="signals" aria-hidden="true"><i></i><i></i><i></i></div>
+     <span id="starStatus" role="status">等待出发 · 0 / 3</span></div>
+     <div class="operate"><button id="takeoff" aria-label="开始探索">开始探索</button><button id="rate" aria-label="切换探索速度，当前一倍">1×</button></div>
+    </div>
+    </div>
+    <dialog id="comparison" aria-labelledby="evolutionTitle"><div class="dialogHead row"><h2 id="evolutionTitle">星港寻宝 · 两个阶段</h2><button class="close">关闭</button></div>
+    <div class="versions"><figure><figcaption>9 月 14 日 · 早期原型</figcaption><img src="assets/star-harbor-proto.webp" loading="lazy" decoding="async" alt="早期的星港寻宝，探索积分和九格藏品"></figure><figure><figcaption>9 月 17 日 · 公开试玩版</figcaption><img src="assets/star-harbor-live.webp" loading="lazy" decoding="async" alt="公开试玩版实拍，第三局跃迁结束后"></figure></div>
+    <p>最早的版本先验证九格玩法。公开版加入了独立入口、三段演示、速度切换、自动探索和局内记录。右图为本次回看原版时的实拍。</p>
+    </dialog><div class="support"><article class="summary"><h3>运营后台配置</h3><p>公告支持配置图文顺序、弹出频率和跳转，后台分语言维护。参与墨西哥线上核验和印尼旧活动核对。</p></article><article class="summary"><h3>迁移与值班</h3><p>参与计划站迁移、聊天切换和 HIWIN 10 个分享域名核对；值班定位过 OVO 提现通道停用。</p></article><article class="summary"><h3>Phone 数据服务</h3><p>参与同步约 37.5 万条存量用户资料，提供查询接口与说明，核对过断线补采和备份还原。</p></article></div><article class="protos"><div class="pairs" aria-label="同一方案的未绑定与已绑定对比"><div class="cropWrap"><span class="cropCap">未绑定 · 新用户</span><div class="crop"><img data-p1="0" src="assets/proto-a.webp" alt="A · 行动福利站 · 未绑定首屏" loading="lazy" decoding="async" ><img data-p1="1" src="assets/proto-b.webp" alt="B · 平台探索厅 · 未绑定首屏" loading="lazy" decoding="async" hidden><img data-p1="2" src="assets/proto-c.webp" alt="C · 现金成长旅程 · 未绑定首屏" loading="lazy" decoding="async" hidden><img data-p1="3" src="assets/proto-d.webp" alt="D · 平台封面大厅 · 未绑定首屏" loading="lazy" decoding="async" hidden><img data-p1="4" src="assets/proto-e.webp" alt="E · 福利体验台 · 未绑定首屏" loading="lazy" decoding="async" hidden><img data-p1="5" src="assets/proto-f.webp" alt="F · 平台随身台 · 未绑定首屏" loading="lazy" decoding="async" hidden></div></div><div class="cropWrap"><span class="cropCap">已绑定 · 账户态</span><div class="crop"><img data-p2="0" src="assets/proto-a-bound.webp" alt="A · 行动福利站 · 已绑定账户态" loading="lazy" decoding="async" ><img data-p2="1" src="assets/proto-b-bound.webp" alt="B · 平台探索厅 · 已绑定账户态" loading="lazy" decoding="async" hidden><img data-p2="2" src="assets/proto-c-bound.webp" alt="C · 现金成长旅程 · 已绑定账户态" loading="lazy" decoding="async" hidden><img data-p2="3" src="assets/proto-d-bound.webp" alt="D · 平台封面大厅 · 已绑定账户态" loading="lazy" decoding="async" hidden><img data-p2="4" src="assets/proto-e-bound.webp" alt="E · 福利体验台 · 已绑定账户态" loading="lazy" decoding="async" hidden><img data-p2="5" src="assets/proto-f-bound.webp" alt="F · 平台随身台 · 已绑定账户态" loading="lazy" decoding="async" hidden></div></div></div><div class="ideas"><div class="num">9 月 12 日　/　Home5 产品评审</div><h3>同一份业务，做了六套首页方案</h3><p>9 月 12 日做了 6 套可切换的首页方案，未绑定和已绑定并排对比。</p><div class="switch" aria-label="查看六套首页方案" role="group"><button data-switch="proto" data-pos="0" aria-pressed="true" data-caption="A · 行动福利站 · 绑定做成明确按钮，完成后切为账户。">A · 行动福利站</button><button data-switch="proto" data-pos="1" aria-pressed="false" data-caption="B · 平台探索厅 · 先逛平台卡片，再连接喜欢的平台。">B · 平台探索厅</button><button data-switch="proto" data-pos="2" aria-pressed="false" data-caption="C · 现金成长旅程 · 绑定、赚取、提现，下一步很清楚。">C · 现金成长旅程</button><button data-switch="proto" data-pos="3" aria-pressed="false" data-caption="D · 平台封面大厅 · 先选平台看封面，绑定后变成账户。">D · 平台封面大厅</button><button data-switch="proto" data-pos="4" aria-pressed="false" data-caption="E · 福利体验台 · 一次只看一个玩法，动作合成票券。">E · 福利体验台</button><button data-switch="proto" data-pos="5" aria-pressed="false" data-caption="F · 平台随身台 · 左侧固定平台栏，适合多平台切换。">F · 平台随身台</button></div><p class="pcap" aria-live="polite">A · 行动福利站 · 绑定做成明确按钮，完成后切为账户。</p><p class="chartnote">9 月 14 日又补了《星曜会客厅》动态大厅评审稿。</p></div></article></section><section class="wrap block rule" id="cases"><div class="kicker">03　/　问题复盘</div><h2>遇到过哪些问题，是怎么处理的</h2><p class="desc">用简单的话记一下当时遇到的问题、处理方式，以及后面留下的习惯。</p><div class="lessons lessons4"><article class="lesson"><div class="id">账号与领奖</div><h3>输错验证码，不用重填</h3><div class="lstep"><b>问题</b>验证码出错会清空资料，游客转注册和切号容易混。</div><div class="lstep fix"><b>解决</b>出错保留已填信息，新人奖励放到登录完成后再发。</div><div class="lstep keep"><b>沉淀</b>改账号先看清三件事：哪个号、钱归谁、何时发奖。</div></article><article class="lesson"><div class="id">资金与缓存</div><h3>防误判，防误锁 36 小时</h3><div class="lstep"><b>问题</b>金沙联调以为少到账；302 上游中断曾可能误锁用户 36 小时。</div><div class="lstep fix"><b>解决</b>分开核对订单/流水/奖励；没拿到真实数据不存长缓存。</div><div class="lstep keep"><b>沉淀</b>账目分开看，未就绪数据不写死缓存。</div></article><article class="lesson"><div class="id">稳定性与真机</div><h3>开奖卡顿不拖累登录</h3><div class="lstep"><b>问题</b>开奖故障曾挡住登录；多种黑屏混在一起难排查。</div><div class="lstep fix"><b>解决</b>拆开开奖和登录监控；按机型分步复测，发热与黑屏已过。</div><div class="lstep keep"><b>沉淀</b>提测带上慢网、横屏和真机，记清复现步骤。</div></article><article class="lesson"><div class="id">L1KT 调研</div><h3>避免题目一边倒</h3><div class="lstep"><b>问题</b>直接比“谁更火”无脑选能中 93%；旧脚本写死年份会报错。</div><div class="lstep fix"><b>解决</b>改成比“谁涨得多”（降到 45%），脚本支持跨年并过滤突发负面。</div><div class="lstep keep"><b>沉淀</b>题目要有悬念、跨年不断档、晚到不填零。</div></article></div></section><section class="dark" id="screens"><div class="wrap block"><div class="kicker">04　/　横版新界面 · 7 个核心页面实拍</div><h2>每个页面做了什么，直接看前后对比与完整截图</h2><p class="desc">先看两组重点对比（30 天签到改前改后、免费转盘入口与完整主页面），再看其余 5 个核心页面实拍。点任意一张图可放大看高清原图。</p><div class="pairStack"><article class="cmpCard"><div class="cmpHead"><h3>30 天签到 · 改前 vs 改后</h3><span>点击任意图放大</span></div><div class="cmpGrid"><button type="button" class="shotTile" data-zoom="1" data-label="30 天签到 · 改前 vs 改后 · 改前 · 需滑动，底栏挡住奖励" aria-label="放大查看 30 天签到 · 改前 vs 改后 · 改前 · 需滑动，底栏挡住奖励"><span class="shotBadge bad">改前 · 需滑动，底栏挡住奖励</span><span class="shotFrame"><img src="assets/shot-1.webp" alt="30 天签到 · 改前 vs 改后 · 改前 · 需滑动，底栏挡住奖励" loading="lazy" decoding="async"></span></button><button type="button" class="shotTile" data-zoom="1" data-label="30 天签到 · 改前 vs 改后 · 改后 · 30 天一屏看全" aria-label="放大查看 30 天签到 · 改前 vs 改后 · 改后 · 30 天一屏看全"><span class="shotBadge good">改后 · 30 天一屏看全</span><span class="shotFrame"><img src="assets/shot-2.webp" alt="30 天签到 · 改前 vs 改后 · 改后 · 30 天一屏看全" loading="lazy" decoding="async"></span></button></div><p class="cmpDesc">把原来需要滑动、还被底栏挡住的日历，改成一屏看全 30 天奖励。</p></article><article class="cmpCard"><div class="cmpHead"><h3>免费幸运转盘 · 入口封面 + 主页面</h3><span>点击任意图放大</span></div><div class="cmpGrid"><button type="button" class="shotTile" data-zoom="1" data-label="免费幸运转盘 · 入口封面 + 主页面 · 活动入口封面" aria-label="放大查看 免费幸运转盘 · 入口封面 + 主页面 · 活动入口封面"><span class="shotBadge info">活动入口封面</span><span class="shotFrame"><img src="assets/shot-3.webp" alt="免费幸运转盘 · 入口封面 + 主页面 · 活动入口封面" loading="lazy" decoding="async"></span></button><button type="button" class="shotTile" data-zoom="1" data-label="免费幸运转盘 · 入口封面 + 主页面 · 完整转盘主页面" aria-label="放大查看 免费幸运转盘 · 入口封面 + 主页面 · 完整转盘主页面"><span class="shotBadge good">完整转盘主页面</span><span class="shotFrame"><img src="assets/shot-4.webp" alt="免费幸运转盘 · 入口封面 + 主页面 · 完整转盘主页面" loading="lazy" decoding="async"></span></button></div><p class="cmpDesc">封面和转盘拆开加载，打开少发 84% 请求，点起来更顺畅。</p></article></div><div class="shotGridTop"><button type="button" class="pageCard" data-zoom="1" data-label="幸运骰子" aria-label="放大查看 幸运骰子"><span class="shotFrame"><img src="assets/shot-5.webp" alt="幸运骰子" loading="lazy" decoding="async"></span><span class="pageMeta"><b><span>03</span>幸运骰子</b><p>停稳再出结果，切弹窗回来不丢记录。</p></span></button><button type="button" class="pageCard" data-zoom="1" data-label="公告与站内信（翻书弹窗）" aria-label="放大查看 公告与站内信（翻书弹窗）"><span class="shotFrame"><img src="assets/shot-6.webp" alt="公告与站内信（翻书弹窗）" loading="lazy" decoding="async"></span><span class="pageMeta"><b><span>04</span>公告与站内信（翻书弹窗）</b><p>合到一个弹窗，列表、正文和海报一屏看全。</p></span></button></div><div class="shotGridBot"><button type="button" class="pageCard" data-zoom="1" data-label="活动中心" aria-label="放大查看 活动中心"><span class="shotFrame"><img src="assets/shot-7.webp" alt="活动中心" loading="lazy" decoding="async"></span><span class="pageMeta"><b><span>05</span>活动中心</b><p>返回保留分类和页码，多档奖励只计一次。</p></span></button><button type="button" class="pageCard" data-zoom="1" data-label="大厅首页 · 运营悬浮入口" aria-label="放大查看 大厅首页 · 运营悬浮入口"><span class="shotFrame"><img src="assets/shot-8.webp" alt="大厅首页 · 运营悬浮入口" loading="lazy" decoding="async"></span><span class="pageMeta"><b><span>06</span>大厅首页 · 运营悬浮入口</b><p>隐藏项自动补位，翻页图加载完再切换。</p></span></button><button type="button" class="pageCard" data-zoom="1" data-label="安全登录与账号" aria-label="放大查看 安全登录与账号"><span class="shotFrame"><img src="assets/shot-9.webp" alt="安全登录与账号" loading="lazy" decoding="async"></span><span class="pageMeta"><b><span>07</span>安全登录与账号</b><p>验证码出错不清内容，键盘弹出不挡按钮。</p></span></button></div><p class="shotZoomHint">以上均为测试环境真实截图（含模拟数据），仅展示页面效果与交互流程，点击任意图可放大。</p></div></section><section class="wrap block" id="speed"><div class="kicker">05　/　速度与安装包优化</div><h2>打开更快更省流量，安装包也再压小一轮</h2><p class="desc">把封面和详情拆开加载，重复打开不再重新下载；昨天也把安卓安装包再压小了一轮。</p><div class="barGrid"><article class="measure wide"><h3>横版安卓安装包（在 Daniel 基线上续压）</h3><div class="barline"><span>改前</span><div class="track" aria-hidden="true"><i class="before" style="width:100%"></i></div><b>34.65 MB</b></div><div class="barline"><span>改后</span><div class="track" aria-hidden="true"><i class="after" style="width:78.23953823953825%"></i></div><b>27.11 MB</b></div><p>清无用图、精简组件并加弱网重连，再减 7.54 MB，已过真机测试。</p></article><article class="measure"><h3>转盘打开网络请求</h3><div class="barline"><span>改前</span><div class="track" aria-hidden="true"><i class="before" style="width:100%"></i></div><b>104 次</b></div><div class="barline"><span>改后</span><div class="track" aria-hidden="true"><i class="after" style="width:16.346153846153847%"></i></div><b>17 次</b></div><p>先显封面再下详情，请求少 83.7%，打开更轻快。</p></article><article class="measure"><h3>转盘首次加载流量</h3><div class="barline"><span>改前</span><div class="track" aria-hidden="true"><i class="before" style="width:100%"></i></div><b>4.73 MB</b></div><div class="barline"><span>改后</span><div class="track" aria-hidden="true"><i class="after" style="width:25.926882029355347%"></i></div><b>1.23 MB</b></div><p>图片流量省 74.1%，弱网等待明显更短。</p></article><article class="measure"><h3>重开活动中心新增请求</h3><div class="barline"><span>改前</span><div class="track" aria-hidden="true"><i class="before" style="width:100%"></i></div><b>44 次</b></div><div class="barline"><span>改后</span><div class="track" aria-hidden="true"><i class="after" style="width:0.0%"></i></div><b>0 次</b></div><p>同页再次打开直接复用，不再重复下载。</p></article><article class="measure"><h3>643 张在用图片总大小</h3><div class="barline"><span>改前</span><div class="track" aria-hidden="true"><i class="before" style="width:100%"></i></div><b>34.93 MB</b></div><div class="barline"><span>改后</span><div class="track" aria-hidden="true"><i class="after" style="width:76.30894114120537%"></i></div><b>26.65 MB</b></div><p>229 张大图改用更轻的 WebP，整体缩小 23.7%。</p></article></div><p class="chartnote">转盘与活动中心为 12/04 印尼语本地实测（1280×720）；图片为 12/07 清单；安装包为 12/27 荣耀真机回归结果（Daniel 拆包 34.65 MB → 27.11 MB，未动生产）。不同批次不累加。</p></section><section class="wrap block rule experiment" id="ideas"><div class="kicker">06　/　L1KT 调研</div><h2>L1KT 做了两件事：加时间线，和研究怎么出题</h2><p class="desc">核心就解决两个问题：让新用户看得懂新闻背景，让题目猜起来有悬念。</p><div class="cmpMethod"><div class="cmHead"><div><div class="num">第一件事 · 解决“看不懂、跳出去查资料流失”</div><h3>① 新增「事件时间线」模块：加前 vs 加后</h3><p class="cmSub">在题目下面只挂 <b>3 条公开事实</b>，帮新用户 10 秒看懂背景（以电影票房题示意，同套做法已进入 BTC 事件线开发）。</p></div><span class="l1Badge tlBadgeTop">已进入开发</span></div><div class="cmGrid"><article class="cmCol bad"><span class="cmTag">❌ 加之前：只有一道干巴巴的题</span><div class="tlMock"><p class="tlQ">《复联5》北美首周末票房能到 3.8 亿美元吗？</p><div class="tlEmpty">（无背景资料，不知道首日卖了多少、机构怎么看）</div><div class="tlBtns"><span class="tlBtn yes">能到</span><span class="tlBtn no">到不了</span></div></div><p class="tlResult">用户心里没底 → 切出去搜新闻 → 跳出站点直接流失</p></article><article class="cmCol good"><span class="cmTag">✅ 加之后：题下自带 3 条事实时间线</span><div class="tlMock"><p class="tlQ">《复联5》北美首周末票房能到 3.8 亿美元吗？</p><div class="tlAxis"><div class="tlNode"><span class="tlDate">12/18</span><b>首日开画：</b>北美首日票房已报 <b>1.80 亿美元</b></div><div class="tlNode"><span class="tlDate">12/19</span><b>机构分歧：</b>两家预测 <b>3.77 亿 vs 3.88 亿</b>（卡住 3.8 亿线）</div><div class="tlNode"><span class="tlDate">12/20</span><b>封盘核对：</b>20:30 截止，按官方周末正式榜结算</div></div><div class="tlBtns"><span class="tlBtn yes">能到</span><span class="tlBtn no">到不了</span></div></div><p class="tlResult">10 秒看懂核心背景 → 不离开页面直接选边 → 明显降低跳出</p></article></div></div><div class="cmpMethod"><div class="cmHead"><div><div class="num" id="sCount">第二件事 · 解决“题目一边倒、猜着没意思”（首批 728 场）</div><h3>② 出题方式调研：同样两部电影，两种问法差一倍</h3><p class="cmSub">拿题库里的真实电影举例：<b>《黑客帝国》</b>（平时 4,035 次/天）vs <b>《终结者》</b>（平时 2,887 次/天）</p></div><div class="switch" role="group" aria-label="切换历史对阵样本"><button data-switch="trial" data-pos="0" aria-pressed="true" data-caption="">首批 728 场</button><button data-switch="trial" data-pos="1" aria-pressed="false" data-caption="">另换 24 组验证</button></div></div><div class="cmGrid battle" aria-live="polite"><article class="cmCol bad" data-metric-box="0"><span class="cmTag">❌ 问法一：直接比“今天谁更火”</span><p class="cmQuote">题目：“《黑客帝国》和《终结者》，今天谁搜的人多？”</p><p class="cmWhy">《黑客帝国》平时就火得多，闭着眼选大热门几乎稳赢。</p><div class="cmStat"><div class="row"><div><strong>无脑选大热门正确率</strong><small>679 / 728 场（一边倒，没意思）</small></div><span class="metric">93.3%</span></div><div class="track"><i style="width:93.3%"></i></div></div></article><article class="cmCol good" data-metric-box="1"><span class="cmTag">✅ 问法二：改比“谁比平时涨得多”</span><p class="cmQuote">题目：“《黑客帝国》和《终结者》，今天谁比自己平时涨得多？”</p><p class="cmWhy">各自和自己平时比涨幅，平时没那么火的《终结者》也能反超。</p><div class="cmStat"><div class="row"><div><strong>无脑选大热门正确率</strong><small>329 / 728 场（接近五五开，有悬念）</small></div><span class="metric">45.2%</span></div><div class="track"><i style="width:45.2%"></i></div></div></article></div></div><p class="printOnly">首批 728 场，无脑选热门：直接比谁更火命中 679/728（93.3%），改比谁比平时涨得多命中 329/728（45.2%）。</p><p class="printOnly">另换 24 组验证（273 场），无脑选热门：直接比谁更火命中 251/273（91.9%），改比谁比平时涨得多命中 125/273（45.8%）。</p><p class="chartnote">补充验证：12 月 20 日拿真实票房和榜单跑通了复盘，修好了核对脚本跨年报错；定下两条防坑规则——5 分钟短时题暂不上、数据晚到先等绝不填零。</p></section><section class="wrap block rule" id="journal"><div class="row foldHead"><div><div class="kicker">07　/　工作记录</div><h2>13 份周报和 12 月下旬补充</h2></div><button class="print" id="expand">全部展开</button></div><p class="desc">日期按周报登记日排列，内容回顾上一周。末两条来自 12 月 14 日至 27 日的本人日报、提交和交付记录。</p><div class="records"><details class="weekly"><summary><span class="num">09.21</span><span>试岗交付与《星港寻宝》</span></summary><p>完成返利演示页、QRIS、报表导出；9/17 发布《星港寻宝》独立试玩。</p></details><details class="weekly"><summary><span class="num">09.28</span><span>公告与活动领取</span></summary><p>推进 6 套 Home5 首页原型；支持公告图文按序弹出，修复领取问题。</p></details><details class="weekly"><summary><span class="num">10.05</span><span>注册与运营配置</span></summary><p>完善游客注册切号、四语文案、新人奖励时点与公告配置。</p></details><details class="weekly"><summary><span class="num">10.12</span><span>计划站迁移与数据</span></summary><p>修正封盘判奖与预测卡推送，参与同步存量用户资料。</p></details><details class="weekly"><summary><span class="num">10.19</span><span>开奖切换与查单</span></summary><p>完成开奖来源切换抽查，参与大发授权与钱包查单。</p></details><details class="weekly"><summary><span class="num">10.26</span><span>监控拆分与时间线建议</span></summary><p>拆开开奖和登录监控；提出 L1KT「事件时间线」建议。</p></details><details class="weekly"><summary><span class="num">11.02</span><span>金沙内部预览</span></summary><p>参与维护金沙版预览环境，补充在线人数配置。</p></details><details class="weekly"><summary><span class="num">11.09</span><span>规则与收款通道</span></summary><p>参与适配金沙 VIP、签到补签和 18 个收款通道。</p></details><details class="weekly"><summary><span class="num">11.16</span><span>横版第一批页面</span></summary><p>参与交付登录、公告、站内信和运营入口，跟进分享域名。</p></details><details class="weekly"><summary><span class="num">11.23</span><span>横版页面开发</span></summary><p>推进账号、消息、签到和运营入口横版界面与后台预览。</p></details><details class="weekly"><summary><span class="num">11.30</span><span>翻书弹窗与活动中心</span></summary><p>公告站内信合并翻书弹窗，完善骰子、活动中心与悬浮入口。</p></details><details class="weekly"><summary><span class="num">12.07</span><span>签到与转盘优化</span></summary><p>30 天签到改一屏，拆开转盘加载并分批压缩图片。</p></details><details class="weekly"><summary><span class="num">12.14</span><span>7 页开发交接</span></summary><p>调整骰子、转盘对齐和音效，完成 7 个页面交接。</p></details><details class="weekly"><summary><span class="num">12.14–18</span><span>真机复测与出题调研</span></summary><p>跟进黑屏、发热和慢网；完成 L1KT 728 场出题调研与演示。</p></details><details class="weekly"><summary><span class="num">12.21–27</span><span>缓存修复、安装包瘦身</span></summary><p>修 302 缓存误锁；Daniel 基线上续压安装包至 27.11 MB；L1KT 12/20 复盘。</p></details></div></section></main><footer><div class="wrap row"><span>黄文渊　 /　2026 年度工作总结　 ·　 技术一群版　 ·　 截至 12 月 27 日</span><a href="#top">回到顶部 ↑</a></div></footer>
+    <dialog id="viewer" aria-label="放大查看页面截图"><div class="row"><b>页面截图</b><button class="close">关闭</button></div><img alt=""></dialog>
+    </div>
+    <script>const samples=[["首批 728 场", 728, 679, 329], ["另换 24 组验证", 273, 251, 125]];
+
+(()=>{
+  const HASH="cc4d032143b1aefc275c714b3261acdb55677059c4770d3b24c0c0ac81460818";
+  const OK_KEY="hwy2026_ok";
+  const gate=document.getElementById("lockGate");
+  const app=document.getElementById("reportApp");
+  const form=document.getElementById("unlockForm");
+  const input=document.getElementById("pwd");
+  const toggle=document.getElementById("togglePwd");
+  const msg=document.getElementById("msg");
+  try{sessionStorage.removeItem("hwy2026_k")}catch{}
+  const openApp=()=>{
+    if(gate)gate.remove();
+    if(app)app.hidden=false;
+    document.body.classList.remove("locked");
+    window.scrollTo(0,0);
+    window.dispatchEvent(new Event("resize"));
+  };
+  try{if(sessionStorage.getItem(OK_KEY)==="1"){openApp();return}}catch{}
+  if(toggle&&input){
+    toggle.addEventListener("click",()=>{
+      const show=input.type==="password";
+      input.type=show?"text":"password";
+      toggle.textContent=show?"隐藏":"显示";
+      toggle.setAttribute("aria-label",show?"隐藏密码":"显示密码");
+      input.focus();
+    });
+  }
+  async function sha256Hex(str){
+    const buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("hwy2026:"+str));
+    return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+  }
+  if(form){
+    form.addEventListener("submit",async e=>{
+      e.preventDefault();
+      const val=(input.value||"").trim();
+      if(!val){msg.textContent="请输入访问密码";return}
+      const hex=await sha256Hex(val);
+      if(hex===HASH){
+        try{sessionStorage.setItem(OK_KEY,"1")}catch{}
+        msg.textContent="";
+        openApp();
+      }else{
+        msg.textContent="密码不正确，请检查后重试";
+        input.select();
+      }
+    });
+  }
+})();
+
+const one=(s,p=document)=>p.querySelector(s),all=(s,p=document)=>[...p.querySelectorAll(s)];
+const setGroup=(name,n)=>{
+  all('[data-switch="'+name+'"]').forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+  all('[data-panel="'+name+'"]').forEach(p=>{p.hidden=+p.dataset.pos!==n});
+};
+const showPhoto=i=>{
+  setGroup('photo',i);
+  all('[data-image]').forEach((img,k)=>img.hidden=i!==k);
+  const b=all('[data-switch="photo"]')[i];
+  one('.gallery figcaption b').textContent=b.textContent;
+  one('.gallery figcaption span').textContent=b.dataset.caption;
+  one('.stage').setAttribute('aria-label','放大查看'+b.textContent);
+};
+const showTrial=i=>{
+  setGroup('trial',i);
+  const [label,total,regular,relative]=samples[i];
+  const sampleTxt=label.includes(total)?label:label+'（'+total+' 场）';
+  one('#sCount').textContent='第二件事 · 解决“题目一边倒、猜着没意思”（'+sampleTxt+'）';
+  const boxes=all('[data-metric-box]');
+  (boxes.length?boxes:all('.battle>div')).forEach((el,k)=>{
+    const count=k?relative:regular,pct=(count/total*100).toFixed(1)+'%';
+    one('small',el).textContent=k?count+' / '+total+' 场（接近五五开，有悬念）':count+' / '+total+' 场（一边倒，没意思）';
+    one('.metric',el).textContent=pct;
+    one('.track i',el).style.width=pct;
+  });
+};
+all('[data-switch]').forEach(btn=>btn.addEventListener('click',()=>{
+ const group=btn.dataset.switch,i=+btn.dataset.pos;
+ if(group==='photo')showPhoto(i);else if(group==='trial')showTrial(i);else setGroup(group,i);
+}));
+all('.module').forEach((m,i)=>m.addEventListener('toggle',()=>{
+ if(!m.open||printing)return;
+ const pic=[-1,-1,1,2,4,-1,3][i];
+ if(pic>=0)showPhoto(pic);
+}));
+const stageBtn=one('.stage');
+if(stageBtn){
+ stageBtn.onclick=()=>{
+  const current=one('[data-image]:not([hidden])');
+  if(!current)return;
+  one('#viewer img').src=current.src;one('#viewer img').alt=current.alt;one('#viewer b').textContent=current.alt;one('#viewer').showModal();
+ };
+}
+all('[data-zoom]').forEach(btn=>btn.addEventListener('click',()=>{
+ const img=one('img',btn);
+ if(!img)return;
+ one('#viewer img').src=img.src;
+ one('#viewer img').alt=img.alt;
+ one('#viewer b').textContent=btn.dataset.label||img.alt;
+ one('#viewer').showModal();
+}));
+all('dialog').forEach(d=>{
+ one('.close',d).onclick=()=>d.close();
+ d.addEventListener('click',e=>{if(e.target===d&&!(e.clientX>d.getBoundingClientRect().left&&e.clientX<d.getBoundingClientRect().right&&e.clientY>d.getBoundingClientRect().top&&e.clientY<d.getBoundingClientRect().bottom))d.close()});
+});
+const speech=one('#speech'),openSpeechBtn=one('#openSpeech'),copyBtn=one('#copy');
+if(speech&&openSpeechBtn){
+ openSpeechBtn.onclick=()=>speech.showModal();
+ speech.addEventListener('close',()=>{if(copyBtn)copyBtn.textContent='复制全文'});
+}
+if(copyBtn){
+ copyBtn.onclick=async()=>{
+  const text=all('#script p').map(p=>p.textContent).join('\n\n');
+  try{await navigator.clipboard.writeText(text);copyBtn.textContent='已复制'}
+  catch{const r=document.createRange();r.selectNodeContents(one('#script'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);let copied=false;try{copied=document.execCommand('copy')}catch{}copyBtn.textContent=copied?'已复制':'已选中，请复制'}
+ };
+}
+const items=all('.weekly'),expand=one('#expand');
+const sync=()=>{expand.textContent=items.every(x=>x.open)?'全部收起':'全部展开'};
+expand.onclick=()=>{const open=!items.every(x=>x.open);items.forEach(x=>x.open=open);sync()};
+items.forEach(d=>d.addEventListener('toggle',sync));
+let opened=[],printing=false;
+window.addEventListener('beforeprint',()=>{printing=true;opened=all('details[open]');all('details').forEach(d=>d.open=true)});
+window.addEventListener('afterprint',()=>{all('details').forEach(d=>d.open=opened.includes(d));printing=false});
+one('#print').onclick=()=>window.print();
+const scrollMeter=()=>one('#progress').style.width=Math.min(100,100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+'%';
+window.addEventListener('scroll',scrollMeter,{passive:true});window.addEventListener('resize',scrollMeter);
+if(one('[data-image]'))showPhoto(1);
+if(one('#sCount'))showTrial(0);
+scrollMeter();
+
+const previewPair=i=>{
+  const btns=all('[data-switch="proto"]');
+  const btn=btns[i];
+  if(!btn)return;
+  btns.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+  all('[data-p1]').forEach((img,k)=>img.hidden=k!==i);
+  all('[data-p2]').forEach((img,k)=>img.hidden=k!==i);
+  one('.pcap').textContent=btn.dataset.caption;
+};
+all('[data-switch="proto"]').forEach((b,i)=>b.addEventListener('click',()=>previewPair(i)));
+previewPair(0);
+
+
+
+
+// 年报只重放三组已核对的演示盘面，完全在页面内运行。
+(()=>{
+  const q=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+  const stages=[
+    [0,1,2,3,4,0,2,3,1],
+    [0,1,2,4,4,4,3,0,1],
+    [0,1,2,3,3,3,4,0,1],
+    [0,3,1,5,5,5,2,4,0]
+  ];
+  const results=['等待出发','星图已解锁','发现新行星','跃迁成功'];
+  const board=q('.cells'),go=q('#takeoff'),rate=q('#rate'),panel=q('.arcade'),status=q('#starStatus');
+  let lap=0,speed=1,running=false;
+  const icons=Array.from({length:9},(_,i)=>{
+    const c=document.createElement('span'),sym=document.createElement('i');
+    c.append(sym);board.append(c);return sym;
+  });
+  function paint(i,n){
+    icons[i].style.backgroundPosition=(n%3*50)+'% '+(n>=3?100:0)+'%';
+  }
+  function render(){
+    stages[lap].forEach((n,i)=>paint(i,n));
+    panel.classList.toggle('landed',lap>0);
+    all('.signals i').forEach((lamp,n)=>lamp.classList.toggle('on',n<lap));
+    go.textContent=['开始探索','继续探索','最后一局','重新开始 ↻'][lap];
+    go.setAttribute('aria-label',go.textContent);
+    const icon=lap===3?0:stages[lap][4];
+    q('.reward i').style.backgroundPosition=(icon%3*50)+'% '+(icon>=3?100:0)+'%';
+    q('.reward b').textContent=results[lap];
+    status.textContent=results[lap]+' · '+lap+' / 3';
+  }
+  function play(){
+    if(running)return;
+    if(lap===3){lap=0;render();return}
+    running=true;panel.classList.remove('landed');
+    go.setAttribute('aria-disabled','true');
+    go.textContent='探索中…';status.textContent='第 '+(lap+1)+' 局 · 飞船出发';
+    const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const begin=performance.now(),factor=speed;
+    const roll=time=>{
+      const t=reduce?2000:(time-begin)*factor;
+      for(let i=0;i<9;i++){
+        const stop=470+(i%3)*230;
+        paint(i,t>=stop?stages[lap+1][i]:(Math.floor(t/77)+i*5+i%3)%6);
+        icons[i].classList.toggle('spinning',t<stop);
+      }
+      if(t<930)return requestAnimationFrame(roll);
+      lap++;running=false;go.removeAttribute('aria-disabled');render();
+    };
+    requestAnimationFrame(roll);
+  }
+  render();go.onclick=play;
+  q('.machine').onclick=play;
+  rate.onclick=()=>{speed=speed%3+1;rate.textContent=speed+'×';rate.setAttribute('aria-label','切换探索速度，当前'+speed+'倍')};
+  q('#compare').onclick=()=>q('#comparison').showModal();
+  if(q('#question')){
+    const questions=[["2026-11-16", ["黑客帝国", "终结者"], [28245, 20206], [4493, 4075]], ["2026-11-20", ["芭比", "奥本海默"], [17192, 42299], [2413, 5628]], ["2026-11-23", ["沙丘（电影）", "银翼杀手 2049"], [84600, 50933], [10880, 7326]]];
+    const pick=all('.pick'),fmt=x=>Math.round(x).toLocaleString('en-US');
+    let idx=0,answered=false;
+    const day=(d,back)=>new Date(Date.parse(d+'T00:00:00Z')-86400000*back).toISOString().slice(5,10).replace('-','.');
+    function question(){
+      answered=false;
+      const [d,titles,base]=questions[idx];
+      q('#replayDate').textContent='点一下感受上面的结论 · 真题 '+(idx+1)+' / '+questions.length;
+      q('#verdict').textContent='';
+      q('#refDays').textContent='来源：2026 年英文维基百科日浏览量（基准为前 7 天日均 '+day(d,9)+'–'+day(d,3)+'）。';
+      pick.forEach((b,j)=>{
+        b.className='pick';b.removeAttribute('aria-disabled');
+        b.innerHTML='<b>《'+titles[j]+'》</b><span>平时约搜 '+fmt(base[j]/7)+' 次/天</span><strong>猜它涨得多</strong>';
+      });
+    }
+    pick.forEach((b,choice)=>b.onclick=()=>{
+      if(answered)return;answered=true;
+      const [d,titles,base,actual]=questions[idx];
+      const gains=actual.map((n,i)=>(7*n/base[i]-1)*100);
+      const winner=+(gains[1]>gains[0]),largest=+(actual[1]>actual[0]);
+      pick.forEach((el,i)=>{
+        el.classList.toggle('best',winner===i);
+        el.setAttribute('aria-disabled','true');
+        el.querySelector('span').textContent='当天 '+fmt(actual[i])+' 次（'+(gains[i]>0?'+':'')+gains[i].toFixed(1)+'%）';
+        el.querySelector('strong').textContent=(choice===i?'你选的 · ':'')+(winner===i?'涨得多（赢）':'涨得少');
+      });
+      const head=choice===winner?'猜对了！':'没猜中：';
+      const rev=winner!==largest?'《'+titles[largest]+'》搜的人更多，但《'+titles[winner]+'》比平时涨得更多，所以它赢。':'《'+titles[winner]+'》'+(gains.every(x=>x<0)?'跌得更少，所以它赢。':'涨幅更高，所以它赢。');
+      q('#verdict').textContent=head+rev;
+    });
+    q('#moreQ').onclick=()=>{idx=(idx+1)%questions.length;question()};question();
+  }
+  all('.takeNotes').forEach(b=>b.onclick=async()=>{
+    const group=b.closest('article'),parts=[group.querySelector('h3').textContent,...[...group.querySelectorAll('li')].map((li,i)=>(i+1)+'. '+li.textContent)];
+    const txt=parts.join('\n');
+    try{await navigator.clipboard.writeText(txt);b.textContent='已复制'}
+    catch{
+      const field=document.createElement('textarea');field.value=txt;
+      field.style.cssText='position:fixed;left:-10000px;top:0';document.body.append(field);field.select();
+      let ok=false;try{ok=document.execCommand('copy')}catch{}field.remove();
+      if(!ok){
+        const range=document.createRange();range.selectNodeContents(group.querySelector('ol'));
+        const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+      }
+      b.textContent=ok?'已复制':'已选中，请复制';
+    }
+    setTimeout(()=>{b.textContent='复制清单'},2300);
+  });
+})();
+
+</script></body></html>
